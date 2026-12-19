@@ -1,943 +1,329 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>家宏装饰 · 透明交付｜业务流程演示</title>
-<style>
-:root{--bg:#f5f0e7;--paper:#fbf8f2;--card:#fffdf9;--ink:#17352b;--ink2:#33473e;--muted:#68766e;--gold:#a77446;--gold2:#d2ae7e;--line:#e3d8c7;--dark:#12271f;--dark2:#1b3a2e;--done:#2f6b55;--donebg:#e8f0ea;--progress:#b57535;--progressbg:#f7ecdc;--waitbg:#eef0ee;--wait:#6f7b74}
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="format-detection" content="telephone=no"><title>家宏装饰 · 透明交付｜业务流程演示</title><style>
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:"PingFang SC","Noto Sans SC","Helvetica Neue",sans-serif;-webkit-font-smoothing:antialiased;line-height:1.6}
-body.lock{overflow:hidden}
-button{font:inherit;color:inherit}
-button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
-.hero{position:relative;overflow:hidden;background:radial-gradient(110% 120% at 88% 0%,#2d5545 0%,#18392d 42%,#0e2119 100%);color:#f7eedf;padding:0 0 42px}
-.hero:before{content:"";position:absolute;right:-220px;bottom:-320px;width:720px;height:720px;border-radius:50%;background:radial-gradient(circle,rgba(201,162,111,.22) 0%,rgba(201,162,111,0) 68%);pointer-events:none}
-.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,rgba(210,174,126,0),rgba(210,174,126,.55),rgba(210,174,126,0))}
-.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
-.topbar{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid rgba(210,174,126,.22)}
-.brand{display:flex;align-items:center;gap:12px;font-family:"Songti SC","STSong",serif;font-size:21px;font-weight:700;letter-spacing:3px;color:#f7eedf}
-.brand .mark{width:30px;height:30px;border-radius:50%;border:1px solid var(--gold2);display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--gold2);letter-spacing:0}
-.topnote{font-size:11px;letter-spacing:2.4px;color:#c9b38d}
-.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:38px;align-items:end;padding-top:30px}
-.eyebrow{font-size:11px;letter-spacing:3px;color:var(--gold2);font-weight:600;margin-bottom:12px}
-h1{font-family:"Songti SC","STSong",serif;font-size:46px;line-height:1.24;font-weight:800;letter-spacing:1px;color:#fbf3e3}
-h1 em{font-style:normal;color:var(--gold2)}
-.lead{margin-top:14px;font-size:14px;line-height:1.85;color:#d7cdbb;max-width:560px;letter-spacing:.4px}
-.project{background:rgba(255,255,255,.055);border:1px solid rgba(210,174,126,.32);border-radius:16px;padding:18px 20px 16px;backdrop-filter:blur(4px)}
-.demo-tag{display:inline-block;font-size:10.5px;letter-spacing:1.6px;color:#f0d9b5;background:rgba(210,174,126,.14);border:1px solid rgba(210,174,126,.36);border-radius:999px;padding:4px 11px;margin-bottom:10px}
-.project h2{font-size:11px;letter-spacing:2px;color:var(--gold2);font-weight:500;margin-bottom:2px}
-.project .pname{font-family:"Songti SC","STSong",serif;font-size:20px;font-weight:700;color:#fbf3e3;letter-spacing:0;margin-bottom:12px;line-height:1.4}
-.project dl{display:grid;grid-template-columns:1fr 1fr;gap:9px 14px}
-.project dl div{border-top:1px solid rgba(210,174,126,.2);padding-top:8px}
-.project dt{font-size:10.5px;color:#b8ad98;letter-spacing:.8px}
-.project dd{font-size:13px;color:#f5ead6;font-weight:600;margin-top:1px}
-main{max-width:1160px;margin:0 auto;padding:26px 28px 46px}
-.sec-head{margin-bottom:16px}
-.sec-no{font-size:11px;letter-spacing:2.4px;color:var(--gold);font-weight:600;margin-bottom:5px}
-.sec-head h2{font-family:"Songti SC","STSong",serif;font-size:29px;font-weight:700;letter-spacing:.5px;color:var(--ink);line-height:1.35}
-.sec-sub{font-size:13px;color:var(--muted);margin-top:7px;line-height:1.75}
-.scope-bar{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin-top:10px;font-size:12px;color:var(--ink2);background:#f8f1e5;border:1px solid var(--line);border-radius:10px;padding:7px 12px;line-height:1.65}
-.scope-bar b{color:var(--gold);font-weight:600;letter-spacing:.5px}
-.flow-panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px 24px;box-shadow:0 12px 36px rgba(23,53,43,.06)}
-.group-label{display:flex;align-items:center;gap:10px;margin:2px 0 12px;font-weight:700;font-size:14px;letter-spacing:1px;color:var(--ink)}
-.group-label em{font-style:normal;font-weight:400;color:var(--muted);font-size:12.5px;letter-spacing:0}
-.gl-line{flex:1;height:1px;background:var(--line);min-width:20px}
-.gl-no{width:22px;height:22px;border-radius:50%;background:var(--dark);color:var(--gold2);font-family:Georgia,serif;font-size:11px;display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto}
-.preflow{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:stretch}
-.flowarrow{display:flex;align-items:center;justify-content:center;color:var(--gold2);font-size:30px;line-height:1;font-family:Georgia,serif}
-.precard{display:flex;flex-direction:column;text-align:left;width:100%;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:17px 18px 13px;cursor:pointer;transition:border-color .16s,box-shadow .16s,transform .16s}
-.precard:hover{border-color:var(--gold2);box-shadow:0 10px 26px rgba(23,53,43,.08);transform:translateY(-2px)}
-.pc-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:7px}
-.pnum{font-family:Georgia,"Times New Roman",serif;font-size:13px;color:var(--gold);font-weight:700;letter-spacing:1px}
-.pnum.line{font-family:"PingFang SC","Noto Sans SC",sans-serif;font-size:11.5px;letter-spacing:1.2px}
-.precard h3{font-family:"Songti SC","STSong",serif;font-size:22px;font-weight:700;line-height:1.35}
-.precard p{font-size:12.5px;color:var(--muted);margin-top:5px;line-height:1.7;flex:1}
-.pc-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:11px;padding-top:9px;border-top:1px dashed var(--line);font-size:11.5px;color:var(--muted)}
-.pc-foot b{color:var(--ink);font-weight:600}
-.go{color:var(--gold);font-weight:600;white-space:nowrap}
-.signbar{display:flex;align-items:center;gap:12px;width:100%;margin:11px 0 22px;background:linear-gradient(90deg,var(--dark),#214a3a);color:#f7eedf;border:none;border-radius:14px;padding:12px 18px;text-align:left;cursor:pointer;transition:filter .16s,box-shadow .16s}
-.signbar:hover{filter:brightness(1.08);box-shadow:0 8px 20px rgba(18,39,31,.2)}
-.sign-ico{width:28px;height:28px;border-radius:50%;background:rgba(210,174,126,.18);border:1px solid rgba(210,174,126,.5);color:var(--gold2);display:flex;align-items:center;justify-content:center;flex:0 0 auto;font-size:12px}
-.sign-main{flex:1;display:flex;flex-direction:column;gap:1px;min-width:0}
-.sign-main b{font-size:14.5px;letter-spacing:.6px;font-weight:600}
-.sign-main small{font-size:11.5px;color:#c9bda8;font-weight:400;line-height:1.5}
-.signbar .go{color:var(--gold2);font-size:12px}
-.badge{display:inline-flex;align-items:center;gap:3px;font-size:10.8px;font-weight:600;padding:3px 9px;border-radius:999px;white-space:nowrap;line-height:1.5}
-.badge.done{background:var(--donebg);color:var(--done)}
-.badge.prog{background:var(--progressbg);color:var(--progress)}
-.badge.wait{background:var(--waitbg);color:var(--wait)}
-.phases{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-.phase{background:var(--paper);border:1px solid var(--line);border-radius:16px;display:flex;flex-direction:column;overflow:hidden;transition:border-color .16s,box-shadow .16s}
-.phase:hover{border-color:var(--gold2);box-shadow:0 10px 28px rgba(23,53,43,.08)}
-.phase.cur{border-color:#d7b98e;box-shadow:0 8px 24px rgba(167,116,70,.12)}
-.phase-head{flex:1;display:flex;flex-direction:column;text-align:left;width:100%;padding:15px 15px 11px;background:none;border:none;cursor:pointer}
-.phase-head:hover{background:rgba(210,174,126,.06)}
-.ph-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:8px}
-.phase h3{font-family:"Songti SC","STSong",serif;font-size:22px;font-weight:700;line-height:1.3}
-.lscope{font-size:12px;color:var(--gold);font-weight:600;margin-top:2px;line-height:1.55;letter-spacing:.2px}
-.ph-sub{font-size:11.8px;color:var(--muted);line-height:1.65;margin-top:4px;flex:1}
-.ph-stat{margin-top:9px;padding-top:8px;border-top:1px dashed var(--line);font-size:11.6px;display:flex;flex-direction:column;gap:2px;line-height:1.6}
-.ph-stat b{color:var(--ink);font-weight:600}
-.ph-stat span{color:var(--muted)}
-.ph-view{margin-top:7px;font-size:11.3px;color:var(--gold);font-weight:600;display:flex;justify-content:space-between;align-items:center;gap:6px}
-.ph-view span{font-size:15px;line-height:1}
-.chips{display:flex;flex-wrap:wrap;gap:5px;padding:9px 12px 13px;border-top:1px solid var(--line);background:#fbf7ef}
-.chip{display:inline-flex;align-items:center;gap:4px;padding:5px 8px;border-radius:999px;border:1px solid var(--line);background:#fffdf9;font-size:11px;color:var(--ink2);cursor:pointer;line-height:1.3;text-align:left;transition:border-color .14s,color .14s,background .14s}
-.chip:hover{border-color:var(--gold);color:var(--gold);background:#fff}
-.chip i{width:6px;height:6px;border-radius:50%;flex:0 0 auto;background:#c9c1b2}
-.chip.done i{background:#3c8a6d}
-.chip.prog{border-color:#e2c9a5;background:#faf0e1;color:#8a5a22;font-weight:600}
-.chip.prog i{background:#c08038}
-.chip.wait{color:#6f7b74}
-footer{background:var(--dark);color:#cfc4ae;padding:20px 0}
-footer .wrap{display:flex;justify-content:space-between;gap:24px;align-items:flex-start}
-footer b{font-family:"Songti SC","STSong",serif;color:#f3e7d2;font-size:15px;letter-spacing:1px}
-footer p{font-size:11.5px;line-height:1.75;max-width:700px;color:#b7ac97;margin-top:4px}
-.fine{font-size:11px;line-height:1.8;color:#9e9483;text-align:right;white-space:nowrap}
-/* 详情弹层 */
-.overlay{position:fixed;inset:0;z-index:100;background:rgba(8,20,15,.58);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);display:flex;align-items:center;justify-content:center;padding:24px;opacity:0;transition:opacity .18s;touch-action:none}
-.overlay[hidden]{display:none}
-.overlay.open{opacity:1}
-.sheet:focus{outline:none}
-.sheet{width:min(680px,100%);max-height:min(88vh,860px);background:var(--paper);border-radius:22px;box-shadow:0 30px 80px rgba(0,0,0,.35);display:flex;flex-direction:column;overflow:hidden;transform:translateY(12px) scale(.985);transition:transform .2s}
-.overlay.open .sheet{transform:none}
-.sheet-head{display:flex;align-items:flex-start;gap:14px;padding:19px 24px 15px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#fbf8f2,#f6f0e5);flex:0 0 auto}
-.sheet-headtxt{min-width:0;flex:1}
-.sheet-kicker{font-size:10.5px;letter-spacing:1.8px;color:var(--gold);font-weight:600;margin-bottom:3px}
-.sheet-head h2{font-family:"Songti SC","STSong",serif;font-size:24px;font-weight:700;line-height:1.35;color:var(--ink)}
-.sheet-close{margin-left:auto;flex:0 0 auto;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:21px;color:var(--ink);cursor:pointer;line-height:1;display:flex;align-items:center;justify-content:center;transition:background .14s,border-color .14s}
-.sheet-close:hover{background:var(--progressbg);border-color:var(--gold2)}
-.sheet-body{padding:19px 24px 23px;overflow:auto;overscroll-behavior:contain;flex:1;touch-action:pan-y}
-.sheet-foot{display:flex;gap:10px;padding:12px 24px;border-top:1px solid var(--line);background:#f6f0e5;flex:0 0 auto}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;color:#17352b;line-height:1.6;overflow-x:hidden;background:#f5f0e7;background-image:radial-gradient(900px 420px at 88% -80px,rgba(201,162,111,.22),rgba(201,162,111,0) 70%),radial-gradient(700px 380px at -10% 12%,rgba(47,107,85,.10),rgba(47,107,85,0) 70%);background-repeat:no-repeat}
+button{font:inherit;color:inherit;-webkit-appearance:none;appearance:none;cursor:pointer;-webkit-tap-highlight-color:rgba(23,53,43,.08);text-align:left}
+button:focus{outline:none}
+button:focus-visible{outline:2px solid #a77446;outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.topbar{display:-webkit-box;display:flex;-webkit-box-align:center;align-items:center;-webkit-box-pack:justify;justify-content:space-between;padding:15px 0 10px}
+.brand{display:-webkit-box;display:flex;-webkit-box-align:center;align-items:center;font-weight:700;letter-spacing:1px;font-size:15px}
+.mark{width:28px;height:28px;border-radius:8px;background:#12271f;color:#e2c08e;display:-webkit-inline-box;display:inline-flex;-webkit-box-align:center;align-items:center;-webkit-box-pack:center;justify-content:center;font-family:"Songti SC","STSong",serif;margin-right:8px;font-size:16px;flex:none}
+.topnote{font-size:10.5px;letter-spacing:2px;color:#68766e}
+.hero{padding:2px 0 0}
+.hero-grid{display:-ms-grid;display:grid;-ms-grid-columns:1.36fr 1fr;grid-template-columns:1.36fr 1fr;grid-gap:24px;gap:24px;-webkit-box-align:center;align-items:center;padding:16px 0 22px}
+.eyebrow{font-size:10.5px;letter-spacing:2.2px;color:#a77446;font-weight:600;margin-bottom:7px}
+h1{font-family:"Songti SC","STSong",serif;font-size:43px;line-height:1.22;font-weight:700;letter-spacing:1px}
+h1 em{font-style:normal;color:#a77446}
+.lead{font-size:13.5px;color:#33473e;line-height:1.85;margin-top:11px;max-width:640px}
+.project{background:#fffdf9;border:1px solid #e3d8c7;border-radius:16px;padding:15px 17px 13px;box-shadow:0 10px 28px rgba(23,53,43,.06)}
+.demo-tag{display:inline-block;font-size:10px;letter-spacing:1px;color:#a77446;background:#f3eadc;border:1px solid #e9dcc6;border-radius:999px;padding:2px 9px;margin-bottom:7px}
+.project h2{font-size:10px;letter-spacing:2px;color:#68766e;font-weight:500;margin-bottom:2px}
+.pname{font-family:"Songti SC","STSong",serif;font-size:20px;font-weight:700;color:#17352b;margin-bottom:9px;line-height:1.35}
+.pmeta{display:-ms-grid;display:grid;-ms-grid-columns:1fr 1fr;grid-template-columns:1fr 1fr;grid-gap:7px 14px;gap:7px 14px}
+.pm{min-width:0}
+.pmeta dt{font-size:10px;color:#68766e;line-height:1.5}
+.pmeta dd{font-size:12.5px;font-weight:600;color:#17352b;line-height:1.55;word-break:break-word}
+main{padding:18px 0 30px}
+.sec-no{font-size:10.5px;letter-spacing:2px;color:#a77446;font-weight:600}
+.sec-t{font-family:"Songti SC","STSong",serif;font-size:27px;font-weight:700;margin-top:4px;line-height:1.35}
+.sec-sub{font-size:12.5px;color:#68766e;line-height:1.75;margin-top:6px;max-width:900px}
+.flow-panel{margin-top:13px;background:#fffdf9;background-image:linear-gradient(180deg,#fffdf9,#f9f4ea);border:1px solid #e3d8c7;border-radius:20px;padding:16px 14px 14px;box-shadow:0 12px 30px rgba(23,53,43,.05)}
+.group-label{display:-webkit-box;display:flex;-webkit-box-align:center;align-items:center;flex-wrap:wrap;font-family:"Songti SC","STSong",serif;font-size:15px;font-weight:700;color:#17352b;margin-bottom:9px}
+.group-label .gl-no{display:-webkit-inline-box;display:inline-flex;width:22px;height:22px;border-radius:50%;background:#12271f;color:#e2c08e;font-family:Georgia,serif;font-size:11px;-webkit-box-align:center;align-items:center;-webkit-box-pack:center;justify-content:center;margin-right:8px;flex:none}
+.group-label em{font-style:normal;font-family:"PingFang SC","Hiragino Sans GB",sans-serif;font-size:11.5px;font-weight:400;color:#68766e;margin-left:8px}
+.group-label.mt{margin-top:15px}
+.preflow{display:-webkit-box;display:flex;-webkit-box-align:stretch;align-items:stretch}
+.precard{-webkit-box-flex:1;flex:1;min-width:0;background:#fffdf9;border:1px solid #e3d8c7;border-radius:14px;padding:11px 12px 9px;transition:border-color .15s,box-shadow .15s}
+.precard:hover{border-color:#d2ae7e;box-shadow:0 5px 16px rgba(23,53,43,.07)}
+.flowarrow{padding:0 7px;display:-webkit-box;display:flex;-webkit-box-align:center;align-items:center;color:#d2ae7e;font-family:Georgia,serif;font-size:24px;flex:none}
+.pc-top{display:-webkit-box;display:flex;-webkit-box-align:center;align-items:center;-webkit-box-pack:justify;justify-content:space-between}
+.pnum{font-family:Georgia,serif;font-size:11.5px;color:#a77446;font-weight:700;letter-spacing:1px}
+.badge{display:inline-block;font-size:10px;padding:2px 8px;border-radius:999px;white-space:nowrap;line-height:1.5;font-weight:600}
+.badge.done{color:#2f6b55;background:#e8f0ea}
+.badge.prog{color:#b57535;background:#f7ecdc}
+.badge.wait{color:#6f7b74;background:#eef0ee}
+.precard h3{font-family:"Songti SC","STSong",serif;font-size:20px;margin-top:4px;font-weight:700;line-height:1.3}
+.precard p{font-size:11px;color:#68766e;line-height:1.6;margin-top:2px}
+.pc-foot{display:-webkit-box;display:flex;-webkit-box-pack:justify;justify-content:space-between;-webkit-box-align:center;align-items:center;margin-top:6px;font-size:10.5px;color:#68766e}
+.pc-foot b{color:#17352b;font-weight:600}
+.go{color:#a77446;font-weight:600;white-space:nowrap}
+.signbar{display:-webkit-box;display:flex;-webkit-box-align:center;align-items:center;width:100%;background:#17352b;background-image:linear-gradient(90deg,#17352b,#214638);color:#f6f0e6;border:0;border-radius:14px;padding:11px 14px;margin:9px 0 2px}
+.sign-ico{flex:none;width:27px;height:27px;border-radius:50%;background:rgba(226,192,142,.18);color:#e2c08e;display:-webkit-box;display:flex;-webkit-box-align:center;align-items:center;-webkit-box-pack:center;justify-content:center;margin-right:10px;font-size:13px}
+.sign-main{-webkit-box-flex:1;flex:1;min-width:0}
+.sign-main b{display:block;font-family:"Songti SC","STSong",serif;font-size:17px;letter-spacing:.5px;line-height:1.4}
+.sign-main small{display:block;font-size:10.5px;color:#d8c6ab;margin-top:1px}
+.signbar .go{color:#e2c08e;margin-left:8px}
+.phases{display:-ms-grid;display:grid;-ms-grid-columns:1fr 1fr 1fr 1fr;grid-template-columns:repeat(4,minmax(0,1fr));grid-gap:10px;gap:10px;margin-top:9px}
+.phase{background:#fffdf9;border:1px solid #e3d8c7;border-radius:15px;overflow:hidden;display:-webkit-box;display:flex;-webkit-box-orient:vertical;-webkit-box-direction:normal;flex-direction:column;min-width:0}
+.phase-head{display:block;width:100%;background:transparent;border:0;border-top:3px solid #d2ae7e;padding:11px 11px 8px}
+.phase-head:hover{background:#fbf5eb}
+.ph-top{display:-webkit-box;display:flex;-webkit-box-pack:justify;justify-content:space-between;-webkit-box-align:center;align-items:center}
+.phase h3{font-family:"Songti SC","STSong",serif;font-size:20px;margin-top:3px;font-weight:700;line-height:1.3}
+.ph-sub{font-size:10.5px;color:#68766e;line-height:1.62;margin-top:3px;min-height:34px}
+.ph-stat{margin-top:6px;font-size:10.5px;color:#33473e;line-height:1.55}
+.ph-stat b{display:block;font-size:10.8px;color:#17352b;font-weight:600}
+.ph-stat span{display:block;color:#68766e}
+.ph-view{display:inline-block;margin-top:5px;font-size:10.5px;color:#a77446;font-weight:600}
+.chips{padding:7px 9px 8px;border-top:1px dashed #eadfce}
+.chip{display:inline-block;background:#fffdf9;border:1px solid #e3d8c7;border-radius:999px;padding:4px 9px;font-size:10.8px;color:#33473e;margin:0 5px 5px 0;line-height:1.45;white-space:nowrap}
+.chip i{display:inline-block;width:6px;height:6px;border-radius:50%;margin-right:4px;vertical-align:1px;background:#b9c0ba}
+.chip.done{background:#e8f0ea;border-color:#cfdfd4;color:#2f6b55}
+.chip.done i{background:#2f6b55}
+.chip.prog{background:#f7ecdc;border-color:#ead4b7;color:#b57535}
+.chip.prog i{background:#b57535}
+.chip.wait i{background:#b9c0ba}
+.aftercare-list{list-style:none;padding:0 12px 11px;font-size:10.5px;color:#68766e;line-height:1.9}
+.aftercare-list li{position:relative;padding-left:13px}
+.aftercare-list li:before{content:"";position:absolute;left:2px;top:8px;width:4px;height:4px;border-radius:50%;background:#d2ae7e}
+.legend{display:-webkit-box;display:flex;flex-wrap:wrap;-webkit-box-align:center;align-items:center;font-size:10.5px;color:#68766e;margin-top:9px}
+.legend span{margin-right:14px;white-space:nowrap}
+.legend i{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:4px;vertical-align:0}
+.teaser{margin-top:16px;background:#fffdf9;border:1px solid #e3d8c7;border-radius:14px;padding:12px 14px;font-size:12px;color:#33473e;line-height:1.75}
+.teaser b{font-family:"Songti SC","STSong",serif;font-size:15px;display:block;margin-bottom:2px}
+footer{border-top:1px solid #e3d8c7;padding:13px 0 26px;font-size:10.5px;color:#68766e;line-height:1.8}
+.foot-in{display:-webkit-box;display:flex;-webkit-box-pack:justify;justify-content:space-between;flex-wrap:wrap}
+.foot-in span{margin-right:16px}
+/* ---------- 弹层 ---------- */
+.overlay{position:fixed;top:0;left:0;right:0;bottom:0;z-index:100;background:rgba(8,20,15,.58);display:none;-webkit-box-align:center;align-items:center;-webkit-box-pack:center;justify-content:center;padding:20px;-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.overlay.open{display:-webkit-box;display:flex}
+.sheet{width:100%;max-width:680px;max-height:88vh;background:#fbf8f2;border-radius:20px;box-shadow:0 30px 80px rgba(0,0,0,.35);display:-webkit-box;display:flex;-webkit-box-orient:vertical;-webkit-box-direction:normal;flex-direction:column;overflow:hidden;outline:none}
+.sheet-head{display:-webkit-box;display:flex;-webkit-box-align:start;align-items:flex-start;padding:16px 20px 12px;border-bottom:1px solid #e3d8c7;background:#f8f3ea;flex:0 0 auto}
+.sheet-headtxt{-webkit-box-flex:1;flex:1;min-width:0}
+.sheet-kicker{font-size:10.5px;letter-spacing:1.6px;color:#a77446;font-weight:600;margin-bottom:3px}
+.sheet-head h2{font-family:"Songti SC","STSong",serif;font-size:23px;font-weight:700;line-height:1.35;color:#17352b;word-break:break-word}
+.sheet-close{flex:none;width:36px;height:36px;border-radius:50%;border:1px solid #e3d8c7;background:#fff;font-size:22px;color:#17352b;line-height:1;display:-webkit-box;display:flex;-webkit-box-align:center;align-items:center;-webkit-box-pack:center;justify-content:center;margin-left:12px;text-align:center;padding:0}
+.sheet-body{padding:15px 20px 19px;overflow-y:auto;-webkit-overflow-scrolling:touch;flex:1;min-height:0}
+.sheet-foot{display:-webkit-box;display:flex;padding:9px 15px 10px;border-top:1px solid #e3d8c7;background:#f6f0e5;flex:0 0 auto}
 .sheet-foot[hidden]{display:none}
-.navbtn{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px;text-align:left;background:#fffdf9;border:1px solid var(--line);border-radius:12px;padding:9px 13px;cursor:pointer;transition:border-color .14s,box-shadow .14s}
-.navbtn:hover{border-color:var(--gold2);box-shadow:0 4px 12px rgba(23,53,43,.06)}
+.navbtn{-webkit-box-flex:1;flex:1;min-width:0;background:#fffdf9;border:1px solid #e3d8c7;border-radius:12px;padding:8px 11px;display:block;margin-right:8px}
+.navbtn.next{text-align:right;margin-right:0}
 .navbtn[hidden]{display:none}
-.navbtn.next{text-align:right;align-items:flex-end}
-.navbtn small{font-size:10px;color:var(--gold);letter-spacing:.6px;font-weight:600}
-.navbtn b{font-size:12.5px;color:var(--ink);font-weight:600;line-height:1.45;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
-.navbtn:disabled{opacity:.38;cursor:default;box-shadow:none;border-color:var(--line)}
-/* 详情内容 */
-.dbody{display:flex;flex-direction:column;gap:13px}
-.dtop{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
-.dtop-date{font-size:12px;color:var(--muted)}
-.dtop-date b{color:var(--ink);font-weight:600}
-.dsec{font-size:13px;font-weight:600;color:var(--gold);letter-spacing:1px;margin-top:1px}
-.dtext{font-size:14px;color:var(--ink2);line-height:1.85}
-.dlist{list-style:none;display:flex;flex-direction:column;gap:9px}
-.dlist li{position:relative;padding-left:18px;font-size:13.5px;line-height:1.8;color:var(--ink2)}
-.dlist li:before{content:"";position:absolute;left:2px;top:10px;width:6px;height:6px;border-radius:50%;background:var(--gold2)}
-.dnote{font-size:11.5px;color:#8a8578;line-height:1.75;background:#f5f0e7;border-radius:10px;padding:10px 12px}
-.dfields{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.dfields-3{grid-template-columns:1.25fr .7fr .95fr}
-.dfields>div{background:#fffdf9;border:1px solid var(--line);border-radius:12px;padding:11px 13px;display:flex;flex-direction:column;gap:2px;min-width:0}
-.dfields span{font-size:10.5px;color:#8a8578;letter-spacing:.4px}
-.dfields b{font-size:13.5px;color:var(--ink);font-weight:600;line-height:1.55;word-break:break-word}
-.dbar{height:6px;border-radius:999px;background:#eadfce;overflow:hidden;margin-top:-3px}
-.dbar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#a77446,#c99d68)}
-.dlead{font-size:12.5px;color:var(--muted);line-height:1.8}
-.drows{display:flex;flex-direction:column;gap:8px}
-.drow{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:#fffdf9;border:1px solid var(--line);border-radius:13px;padding:11px 12px;cursor:pointer;transition:border-color .14s,box-shadow .14s,transform .14s}
-.drow:hover{border-color:var(--gold2);box-shadow:0 5px 16px rgba(23,53,43,.07);transform:translateY(-1px)}
-.drow-no{flex:0 0 auto;width:27px;height:27px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11.5px;font-weight:700;background:var(--waitbg);color:var(--wait)}
-.drow-no.done{background:var(--donebg);color:var(--done)}
-.drow-no.prog{background:var(--progressbg);color:var(--progress)}
-.drow-main{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
-.drow-main b{font-size:13.5px;font-weight:600;color:var(--ink);line-height:1.5}
-.drow-main small{font-size:11px;color:var(--muted);line-height:1.55}
-.drow .badge{flex:0 0 auto}
-.drow-chev{flex:0 0 auto;color:var(--gold2);font-size:18px;line-height:1;font-family:Georgia,serif}
-.dimg{border-radius:14px;overflow:hidden;background:#eae3d7;border:1px solid var(--line)}
-.dimg img{display:block;width:100%;height:auto;max-height:270px;object-fit:cover}
-.dflowhint{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:11.5px;color:var(--muted);background:#f5f0e7;border-radius:10px;padding:9px 12px}
-.dflowhint b{color:var(--ink);font-weight:600}
-.dmerge{background:#f7f1e5;border:1px solid #eadcc5;flex-direction:column;align-items:flex-start;gap:4px}
-.dmerge span{color:var(--gold);font-weight:600;letter-spacing:.8px}
-.dmerge b{font-size:12.5px;line-height:1.65;font-weight:600}
-@media(min-width:1080px){
- .phases{grid-template-columns:repeat(4,1fr);gap:12px}
- .phase-head{padding:14px 13px 10px}
- .phase h3{font-size:21px}
- .chips{padding:9px 10px 12px;gap:5px}
- .chip{font-size:10.6px;padding:4px 7px}
+.navbtn small{display:block;font-size:10px;color:#a77446;letter-spacing:.5px;font-weight:600;line-height:1.4}
+.navbtn b{display:block;font-size:12.5px;color:#17352b;font-weight:600;line-height:1.45;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.navbtn:disabled{opacity:.38}
+.dstatusline{display:-webkit-box;display:flex;-webkit-box-align:center;align-items:center;flex-wrap:wrap;margin-bottom:9px}
+.dstatusline .badge{margin-right:8px}
+.dkick{font-size:10.5px;color:#68766e}
+.dlead{font-size:13.5px;line-height:1.85;color:#33473e;margin-bottom:12px}
+.dsec{font-size:11.5px;font-weight:700;color:#a77446;letter-spacing:1.4px;margin:14px 0 7px}
+.fields{display:-ms-grid;display:grid;-ms-grid-columns:1fr 1fr;grid-template-columns:1fr 1fr;grid-gap:9px;gap:9px}
+.field{background:#fffdf9;border:1px solid #e3d8c7;border-radius:11px;padding:9px 11px;min-width:0;display:block}
+.field.wide{-ms-grid-column-span:2;grid-column:1 / -1}
+.field span{display:block;font-size:10px;color:#8a8578;letter-spacing:.4px;margin-bottom:1px}
+.field b{display:block;font-size:12.8px;color:#17352b;font-weight:600;line-height:1.55;word-break:break-word}
+.dlist{list-style:none}
+.dlist li{position:relative;padding-left:16px;font-size:12.8px;line-height:1.8;color:#33473e;margin-bottom:4px}
+.dlist li:before{content:"";position:absolute;left:2px;top:9px;width:5px;height:5px;border-radius:50%;background:#d2ae7e}
+.drow{display:-webkit-box;display:flex;-webkit-box-align:center;align-items:center;width:100%;background:#fffdf9;border:1px solid #e3d8c7;border-radius:12px;padding:8px 10px;margin-bottom:7px}
+.drow:hover{border-color:#d2ae7e}
+.drow-no{flex:none;width:24px;height:24px;border-radius:50%;display:-webkit-box;display:flex;-webkit-box-align:center;align-items:center;-webkit-box-pack:center;justify-content:center;font-size:11px;font-weight:700;background:#eef0ee;color:#6f7b74;margin-right:9px}
+.drow-no.done{background:#e8f0ea;color:#2f6b55}
+.drow-no.prog{background:#f7ecdc;color:#b57535}
+.drow-main{-webkit-box-flex:1;flex:1;min-width:0}
+.drow-main b{display:block;font-size:13px;font-weight:600;color:#17352b;line-height:1.45}
+.drow-main small{display:block;font-size:10.5px;color:#68766e;line-height:1.5;margin-top:1px}
+.drow .badge{flex:none;margin-left:7px;font-size:10px;padding:2px 7px}
+.drow-chev{flex:none;color:#d2ae7e;font-size:18px;line-height:1;font-family:Georgia,serif;margin-left:5px}
+.dnote{font-size:10.8px;color:#8a8578;line-height:1.7;background:#f5f0e7;border-radius:9px;padding:8px 10px;margin-top:11px}
+.dhint{font-size:11px;color:#68766e;background:#f5f0e7;border-radius:9px;padding:7px 10px;margin-top:11px;line-height:1.65}
+.linkbtn{display:inline;border:0;background:transparent;color:#a77446;font-weight:600;padding:0;text-decoration:underline;font-size:11px}
+body.lock{overflow:hidden}
+@media(max-width:1020px){
+ .phases{-ms-grid-columns:1fr 1fr;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .ph-sub{min-height:0}
 }
-@media(max-width:900px){
- .hero-grid{grid-template-columns:1fr;gap:20px;align-items:start}
- h1{font-size:41px}
- .project{max-width:560px}
+@media(max-width:760px){
+ .hero-grid{-ms-grid-columns:1fr;grid-template-columns:1fr;grid-gap:14px;gap:14px;padding-top:10px}
+ h1{font-size:35px}
+ .topnote{display:none}
 }
 @media(max-width:640px){
- .wrap,main{padding-left:16px;padding-right:16px}
- .topbar{padding:14px 0}
- .topnote{display:none}
- .hero{padding-bottom:26px}
- .hero-grid{padding-top:20px;gap:16px}
- h1{font-size:34px}
- .eyebrow{margin-bottom:9px}
- .lead{font-size:13.5px;margin-top:11px}
- .project{padding:15px 14px 13px}
- .project .pname{font-size:19px;margin-bottom:10px}
- main{padding-top:20px;padding-bottom:32px}
- .sec-head{margin-bottom:13px}
- .sec-head h2{font-size:23px}
- .sec-sub{font-size:12.5px}
- .scope-bar{font-size:11.5px;display:flex}
- .flow-panel{padding:14px 12px 15px;border-radius:16px}
- .group-label{font-size:13px;gap:8px;flex-wrap:wrap}
- .group-label em{font-size:11.5px}
- .gl-line{display:none}
- .preflow{grid-template-columns:1fr;gap:6px}
- .flowarrow{height:16px;font-size:22px;transform:rotate(90deg)}
- .precard{padding:14px 14px 11px}
- .precard h3{font-size:21px}
- .signbar{padding:12px 13px;gap:10px;flex-wrap:wrap;margin:10px 0 18px}
- .sign-main{flex-basis:calc(100% - 42px)}
- .sign-main small{font-size:11px}
- .signbar .go{flex-basis:100%;text-align:right;font-size:11.5px;margin-top:-4px}
- .phases{grid-template-columns:1fr;gap:11px}
- .phase-head{padding:14px 14px 10px}
- .phase h3{font-size:21px}
- .ph-sub{min-height:0}
- .chips{padding:9px 11px 12px}
- .chip{font-size:11.4px;padding:5px 9px}
- footer .wrap{flex-direction:column;gap:9px}
- .fine{text-align:left;white-space:normal}
- .overlay{padding:0;align-items:flex-end}
- .sheet{width:100%;max-height:92vh;border-radius:20px 20px 0 0;transform:translateY(26px)}
- .sheet-head{padding:15px 16px 12px}
- .sheet-head h2{font-size:22px}
- .sheet-close{width:36px;height:36px}
- .sheet-body{padding:15px 16px 19px}
- .sheet-foot{padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
- .dbody{gap:12px}
- .dlist li{font-size:13px}
- .dfields{grid-template-columns:1fr 1fr;gap:8px}
- .dfields-3{grid-template-columns:1fr 1fr}
- .dfields-3>div:first-child{grid-column:1 / -1}
- .dfields>div{padding:10px 11px}
- .dfields b{font-size:13px}
- .drow{padding:10px 10px;gap:8px}
- .drow .badge{font-size:10px;padding:2px 6px}
- .drow-main b{font-size:13px}
- .drow-main small{font-size:10.5px}
+ .wrap{padding:0 14px}
+ .topbar{padding:13px 0 8px}
+ h1{font-size:32px}
+ .lead{font-size:12.8px;margin-top:9px}
+ .project{padding:12px 13px 11px}
+ .pname{font-size:18px}
+ .pmeta{grid-gap:6px 10px;gap:6px 10px}
+ main{padding:14px 0 24px}
+ .sec-t{font-size:21px}
+ .sec-sub{font-size:12px}
+ .flow-panel{padding:12px 10px 11px;border-radius:16px}
+ .group-label{font-size:14px}
+ .group-label em{display:block;flex-basis:100%;margin:4px 0 0 30px}
+ .preflow{-webkit-box-orient:vertical;-webkit-box-direction:normal;flex-direction:column}
+ .flowarrow{align-self:center;width:16px;height:18px;-webkit-box-pack:center;justify-content:center;transform:rotate(90deg);padding:0;font-size:21px;overflow:hidden}
+ .precard{padding:11px 12px 9px}
+ .precard h3{font-size:19px}
+ .signbar{padding:11px 12px;flex-wrap:wrap}
+ .sign-main{flex-basis:calc(100% - 40px)}
+ .signbar .go{flex-basis:100%;text-align:right;margin:2px 0 0 0;font-size:11px}
+ .phases{-ms-grid-columns:1fr;grid-template-columns:1fr;grid-gap:9px;gap:9px}
+ .phase-head{padding:11px 12px 8px}
+ .phase h3{font-size:19px}
+ .chip{font-size:11.5px;padding:5px 10px}
+ .overlay{padding:0;-webkit-box-align:end;align-items:flex-end}
+ .sheet{max-width:100%;max-height:92vh;border-radius:20px 20px 0 0}
+ .sheet-head{padding:14px 15px 11px}
+ .sheet-head h2{font-size:21px}
+ .sheet-body{padding:13px 15px 16px}
+ .sheet-foot{padding:9px 12px;padding-bottom:calc(9px + env(safe-area-inset-bottom))}
+ .fields{grid-gap:7px;gap:7px}
+ .field{padding:8px 9px}
+ .field b{font-size:12.3px}
+ .drow-main b{font-size:12.5px}
 }
-</style>
-</head>
-<body>
-<header class="hero" id="top">
- <div class="wrap">
-  <div class="topbar">
-   <div class="brand"><span class="mark">家</span>家宏装饰</div>
-   <div class="topnote">透明交付　·　BUSINESS FLOW DEMO</div>
-  </div>
-  <div class="hero-grid">
-   <div>
-    <div class="eyebrow">PROCESS TRANSPARENCY · 全流程可查</div>
-    <h1>从签约到交付，<br><em>每一步都看得见。</em></h1>
-    <p class="lead">签约前只确认两件事：需求确认、方案报价确认。签约后按硬装、定制产品、软装三条业务线推进，每条线拆到具体子环节；点开任意环节，就能看到计划、实际、负责团队和验收记录。</p>
-   </div>
-   <div class="project">
-    <span class="demo-tag">演示页面 · 示例数据</span>
-    <h2>示例项目</h2>
-    <div class="pname">观岚二期森屿 · 131㎡ 全屋套餐</div>
-    <dl>
-     <div><dt>当前阶段</dt><dd>三线并行推进</dd></div>
-     <div><dt>演示基准日</dt><dd>2026-12-18</dd></div>
-     <div><dt>计划工期</dt><dd>11-29 → 01-15</dd></div>
-     <div><dt>当前里程碑</dt><dd>防水与闭水施工中，计划 12-19 完成</dd></div>
-    </dl>
-   </div>
-  </div>
- </div>
-</header>
-<main>
-<section id="overview" aria-labelledby="overviewTitle">
- <div class="sec-head">
-  <div class="sec-no">PROCESS OVERVIEW · 全流程总览</div>
-  <h2 id="overviewTitle">一张图看全流程，三线子环节点开就能看</h2>
-  <div class="sec-sub">签约后按硬装、定制产品、软装三条业务线并进：硬装按标准施工工序归并成 8 个节点，保留正常施工顺序与关键验收；每条线的子环节都能点开看具体进展、负责团队与验收记录。</div>
-  <div class="scope-bar"><b>本页演示范围</b>硬装施工（按标准工序归并为 8 个节点）＋ 定制产品（柜体）＋ 软装（家具、窗帘）</div>
- </div>
- <div class="flow-panel">
-  <div class="group-label"><span class="gl-no">A</span>签约前<em>只做两步确认，把需求和费用确认清楚</em><span class="gl-line"></span></div>
-  <div class="preflow"><button type="button" class="precard" data-open="pre-1">
- <div class="pc-top"><span class="pnum">01</span><span class="badge done">✓ 已完成</span></div>
- <h3>需求确认</h3>
- <p>量房复尺、需求问卷，确认空间清单、套餐范围与关注重点。</p>
- <div class="pc-foot"><span>确认日期　<b>2026-11-18</b></span><span class="go">点击查看 ›</span></div>
- </button><div class="flowarrow" aria-hidden="true">›</div><button type="button" class="precard" data-open="pre-2">
- <div class="pc-top"><span class="pnum">02</span><span class="badge done">✓ 已完成</span></div>
- <h3>方案报价确认</h3>
- <p>方案与选品建议，逐项核对产品清单、费用与交付范围。</p>
- <div class="pc-foot"><span>确认日期　<b>2026-11-24</b></span><span class="go">点击查看 ›</span></div>
- </button></div>
-  <button type="button" class="signbar" data-open="sign">
- <span class="sign-ico">✓</span>
- <span class="sign-main"><b>正式签约　2026-11-28</b><small>从这一刻起，后续每一步都可查</small></span>
- <span class="go">点击查看 ›</span>
- </button>
-  <div class="group-label"><span class="gl-no">B</span>签约后<em>硬装 · 定制产品 · 软装三线并进，统一收尾交付</em><span class="gl-line"></span></div>
-  <div class="phases"><article class="phase cur line-hard">
- <button type="button" class="phase-head" data-open="hard">
-  <div class="ph-top"><span class="pnum line">线 01</span><span class="badge prog">◉ 进行中 3 / 8</span></div>
-  <h3>硬装施工</h3>
-  <div class="lscope">从开工准备到竣工验收的全工序</div>
-  <p class="ph-sub">按硬装标准工序归并成 8 个施工节点，保留正常施工顺序与关键验收，覆盖开工准备、拆除、水电、防水、泥木、涂料、安装到竣工验收。</p>
-  <div class="ph-stat"><b>已完成 3 / 8 · 当前：防水与闭水</b><span>下一步：泥木工程（计划 12-20 开始）</span></div>
-  <span class="ph-view">查看本线全部 8 个子环节 <span>›</span></span>
- </button>
- <div class="chips" aria-label="硬装施工子环节，点击查看详情"><button type="button" class="chip done" data-open="hard-1"><i></i>开工准备</button><button type="button" class="chip done" data-open="hard-2"><i></i>拆除</button><button type="button" class="chip done" data-open="hard-3"><i></i>水电</button><button type="button" class="chip prog" data-open="hard-4"><i></i>防水与闭水</button><button type="button" class="chip wait" data-open="hard-5"><i></i>泥木吊顶</button><button type="button" class="chip wait" data-open="hard-6"><i></i>涂料</button><button type="button" class="chip wait" data-open="hard-7"><i></i>硬装安装</button><button type="button" class="chip wait" data-open="hard-8"><i></i>竣工验收</button></div>
-</article>
-<article class="phase line-custom">
- <button type="button" class="phase-head" data-open="custom">
-  <div class="ph-top"><span class="pnum line">线 02</span><span class="badge prog">◉ 待安装</span></div>
-  <h3>定制产品</h3>
-  <div class="lscope">柜体（款式／板材／五金／尺寸）</div>
-  <p class="ph-sub">从选型定版到排产、到货、安装，拆成 7 个子环节全程可查。</p>
-  <div class="ph-stat"><b>已完成 5 / 7 · 当前：定制产品待安装</b><span>下一步：柜体安装（计划 01-06 开始）</span></div>
-  <span class="ph-view">查看本线全部 7 个子环节 <span>›</span></span>
- </button>
- <div class="chips" aria-label="定制产品子环节，点击查看详情"><button type="button" class="chip done" data-open="custom-1"><i></i>选型定版</button><button type="button" class="chip done" data-open="custom-2"><i></i>下单拆单</button><button type="button" class="chip done" data-open="custom-3"><i></i>排产</button><button type="button" class="chip done" data-open="custom-4"><i></i>发货</button><button type="button" class="chip done" data-open="custom-5"><i></i>到货验收</button><button type="button" class="chip wait" data-open="custom-6"><i></i>柜体安装</button><button type="button" class="chip wait" data-open="custom-7"><i></i>柜体验收</button></div>
-</article>
-<article class="phase cur line-soft">
- <button type="button" class="phase-head" data-open="soft">
-  <div class="ph-top"><span class="pnum line">线 03</span><span class="badge prog">◉ 进行中 2 / 7</span></div>
-  <h3>软装</h3>
-  <div class="lscope">家具 · 窗帘</div>
-  <p class="ph-sub">从选品定版到生产备货、到场、安装摆场，拆成 7 个子环节全程可查。</p>
-  <div class="ph-stat"><b>已完成 2 / 7 · 当前：生产与备货中</b><span>下一步：发货与到场（计划 01-07）</span></div>
-  <span class="ph-view">查看本线全部 7 个子环节 <span>›</span></span>
- </button>
- <div class="chips" aria-label="软装子环节，点击查看详情"><button type="button" class="chip done" data-open="soft-1"><i></i>选品定版</button><button type="button" class="chip done" data-open="soft-2"><i></i>软装下单</button><button type="button" class="chip prog" data-open="soft-3"><i></i>生产备货</button><button type="button" class="chip wait" data-open="soft-4"><i></i>发货到场</button><button type="button" class="chip wait" data-open="soft-5"><i></i>到货验收</button><button type="button" class="chip wait" data-open="soft-6"><i></i>安装摆场</button><button type="button" class="chip wait" data-open="soft-7"><i></i>软装验收</button></div>
-</article>
-<article class="phase line-delivery">
- <button type="button" class="phase-head" data-open="delivery">
-  <div class="ph-top"><span class="pnum line">线 04</span><span class="badge wait">○ 待开始</span></div>
-  <h3>收尾交付</h3>
-  <div class="lscope">开荒保洁 · 业主验收签字 · 交付售后</div>
-  <p class="ph-sub">三条业务线安装完成后统一收尾：开荒保洁（精开荒）、业主验收签字、交付售后与保修登记。</p>
-  <div class="ph-stat"><b>当前：待开始 · 等待三条线安装完成</b><span>计划：01-12 开荒保洁 → 01-15 交付</span></div>
-  <span class="ph-view">查看本线全部 3 个子环节 <span>›</span></span>
- </button>
- <div class="chips" aria-label="收尾交付子环节，点击查看详情"><button type="button" class="chip wait" data-open="delivery-1"><i></i>开荒保洁</button><button type="button" class="chip wait" data-open="delivery-2"><i></i>业主验收签字</button><button type="button" class="chip wait" data-open="delivery-3"><i></i>交付售后</button></div>
-</article></div>
- </div>
-</section>
-</main>
-<footer>
- <div class="wrap">
-  <div><b>家宏装饰 · 透明交付</b><p>本页面为业务流程演示，所有项目名称、日期、人员、进度与验收记录均为示例数据，不代表任何真实客户项目。具体交付范围以合同及套餐配置清单为准。</p></div>
-  <div class="fine">演示版 V3.1 · 2026-12-19<br>家宏装饰 · 全过程可查</div>
- </div>
-</footer>
-
-<!-- 每个环节的详情模板：点击总览里的节点时，在当前页弹出 -->
-<template id="tpl-pre-1"><div class="dbody">
- <div class="dtop"><span class="badge done">✓ 已完成</span><span class="dtop-date">确认日期：<b>2026-11-18</b></span></div>
- <h4 class="dsec">这一环节做什么</h4>
- <ul class="dlist"><li>量房复尺、需求问卷：居住人口、生活习惯、收纳重点、风格偏好、入住时间。</li><li>确认空间清单与重点关注事项，确认套餐配置范围与不含项。</li></ul>
- <div class="dnote">需求确认清楚了，再进入方案与报价确认。</div>
- <div class="dnote">本页为演示示例数据，具体日期与内容以实际确认记录为准。</div>
- </div></template>
-<template id="tpl-pre-2"><div class="dbody">
- <div class="dtop"><span class="badge done">✓ 已完成</span><span class="dtop-date">确认日期：<b>2026-11-24</b></span></div>
- <h4 class="dsec">这一环节做什么</h4>
- <ul class="dlist"><li>按需求与户型出方案和选品建议，确认风格方向、产品配置与交付范围。</li><li>逐项核对产品清单与费用：包含什么、用什么、做多少，写得清清楚楚。</li></ul>
- <div class="dnote">需求和费用确认清楚，明明白白进入正式签约。</div>
- <div class="dnote">本页为演示示例数据，具体日期与内容以实际确认记录为准。</div>
- </div></template>
-<template id="tpl-sign"><div class="dbody">
- <div class="dtop"><span class="badge done">✓ 已完成</span><span class="dtop-date">签约日期：<b>2026-11-28</b></span></div>
- <h4 class="dsec">签约意味着什么</h4>
- <ul class="dlist"><li>需求确认、方案报价确认完成后，正式签约。</li><li>从签约这一刻起，硬装、定制产品、软装三条业务线按排期推进，每一步都可查、有人负责、有记录。</li></ul>
- <div class="dnote">本页为演示示例数据，具体以合同约定为准。</div>
- </div></template>
-<template id="tpl-hard"><div class="dbody">
- <div class="dfields dfields-3">
- <div><span>计划周期</span><b>2026-11-29 → 2027-01-12</b></div>
- <div><span>已完成</span><b>3 / 8</b></div>
- <div><span>当前状态</span><b>防水与闭水</b></div>
-</div>
-<div class="dbar"><i style="width:38%"></i></div>
- <p class="dlead">按硬装标准工序归并成 8 个施工节点，保留正常施工顺序与关键验收，覆盖开工准备、拆除、水电、防水、泥木、涂料、安装到竣工验收。点开任一子环节，可看计划与实际日期、负责团队和验收人。</p>
- <div class="drows"><button type="button" class="drow" data-open="hard-1">
- <span class="drow-no done">✓</span>
- <span class="drow-main"><b>开工准备（材料下单·到货验收·进场交底）</b><small>计划 11-29 ~ 12-03 · 实际 11-29 ~ 12-03</small></span>
- <span class="badge done">已完成</span><span class="drow-chev">›</span>
- </button><button type="button" class="drow" data-open="hard-2">
- <span class="drow-no done">✓</span>
- <span class="drow-main"><b>拆除工程</b><small>计划 12-04 ~ 12-06 · 实际 12-04 ~ 12-06</small></span>
- <span class="badge done">已完成</span><span class="drow-chev">›</span>
- </button><button type="button" class="drow" data-open="hard-3">
- <span class="drow-no done">✓</span>
- <span class="drow-main"><b>水电工程</b><small>计划 12-07 ~ 12-13 · 实际 12-07 ~ 12-14</small></span>
- <span class="badge done">已完成</span><span class="drow-chev">›</span>
- </button><button type="button" class="drow" data-open="hard-4">
- <span class="drow-no prog">4</span>
- <span class="drow-main"><b>防水工程（含闭水试验、隐蔽验收）</b><small>计划 12-15 ~ 12-19 · 实际 12-15 ~ 进行中</small></span>
- <span class="badge prog">进行中</span><span class="drow-chev">›</span>
- </button><button type="button" class="drow" data-open="hard-5">
- <span class="drow-no wait">5</span>
- <span class="drow-main"><b>泥木工程（泥瓦工程、木作吊顶）</b><small>计划 12-20 ~ 12-27 · 实际 —</small></span>
- <span class="badge wait">待开始</span><span class="drow-chev">›</span>
- </button><button type="button" class="drow" data-open="hard-6">
- <span class="drow-no wait">6</span>
- <span class="drow-main"><b>涂料工程</b><small>计划 12-28 ~ 01-05 · 实际 —</small></span>
- <span class="badge wait">待开始</span><span class="drow-chev">›</span>
- </button><button type="button" class="drow" data-open="hard-7">
- <span class="drow-no wait">7</span>
- <span class="drow-main"><b>安装工程（门窗、地板、石材，不含定制柜）</b><small>计划 01-06 ~ 01-09 · 实际 —</small></span>
- <span class="badge wait">待开始</span><span class="drow-chev">›</span>
- </button><button type="button" class="drow" data-open="hard-8">
- <span class="drow-no wait">8</span>
- <span class="drow-main"><b>竣工验收（中期验收、竣工验收）</b><small>计划 01-10 ~ 01-12 · 实际 —</small></span>
- <span class="badge wait">待开始</span><span class="drow-chev">›</span>
- </button></div>
- <div class="dnote">示例说明：日期为演示排期；施工顺序与工期以确认的施工方案、现场条件及合同约定为准。硬装按标准工序归并为 8 个节点，不含定制柜安装（定制产品线单独跟踪）。</div>
- </div></template>
-<template id="tpl-hard-1"><div class="dbody">
- <div class="dtop"><span class="badge done">✓ 已完成</span><span class="dtop-date">从开工准备到竣工验收的全工序</span></div>
- <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">完成材料下单、材料到货验收与进场交底，明确施工顺序、材料进场及验收要求。</p>
- <div class="dflowhint dmerge"><span>包含子环节</span><b>材料下单 · 材料到货验收 · 进场交底（开工）</b></div>
- <div class="dfields">
-  <div><span>计划日期</span><b>11-29 ~ 12-03</b></div>
-  <div><span>实际日期</span><b>11-29 ~ 12-03</b></div>
-  <div><span>负责班组</span><b>项目组 / 材料组</b></div>
-  <div><span>验收责任人</span><b>项目负责人 / 质检员</b></div>
- </div>
- <div class="dflowhint"><span>所属业务线</span><b>硬装施工</b><span>从开工准备到竣工验收的全工序</span></div>
- <div class="dnote">示例说明：日期为演示排期；施工顺序与工期以确认的施工方案、现场条件及合同约定为准。硬装按标准工序归并为 8 个节点，不含定制柜安装（定制产品线单独跟踪）。</div>
- </div></template>
-<template id="tpl-hard-2"><div class="dbody">
- <div class="dtop"><span class="badge done">✓ 已完成</span><span class="dtop-date">从开工准备到竣工验收的全工序</span></div>
- <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">按确认方案完成拆改与垃圾清运，为后续水电、泥木施工创造条件。</p>
- <div class="dflowhint dmerge"><span>包含子环节</span><b>拆除工程</b></div>
- <div class="dfields">
-  <div><span>计划日期</span><b>12-04 ~ 12-06</b></div>
-  <div><span>实际日期</span><b>12-04 ~ 12-06</b></div>
-  <div><span>负责班组</span><b>拆除班组</b></div>
-  <div><span>验收责任人</span><b>项目负责人</b></div>
- </div>
- <div class="dflowhint"><span>所属业务线</span><b>硬装施工</b><span>从开工准备到竣工验收的全工序</span></div>
- <div class="dnote">示例说明：日期为演示排期；施工顺序与工期以确认的施工方案、现场条件及合同约定为准。硬装按标准工序归并为 8 个节点，不含定制柜安装（定制产品线单独跟踪）。</div>
- </div></template>
-<template id="tpl-hard-3"><div class="dbody">
- <div class="dtop"><span class="badge done">✓ 已完成</span><span class="dtop-date">从开工准备到竣工验收的全工序</span></div>
- <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">按水电点位完成开槽、布管布线及点位安装，为隐蔽验收做准备。</p>
- <div class="dflowhint dmerge"><span>包含子环节</span><b>水电工程</b></div>
- <div class="dfields">
-  <div><span>计划日期</span><b>12-07 ~ 12-13</b></div>
-  <div><span>实际日期</span><b>12-07 ~ 12-14</b></div>
-  <div><span>负责班组</span><b>水电班组</b></div>
-  <div><span>验收责任人</span><b>质检员</b></div>
- </div>
- <div class="dflowhint"><span>所属业务线</span><b>硬装施工</b><span>从开工准备到竣工验收的全工序</span></div>
- <div class="dnote">示例说明：日期为演示排期；施工顺序与工期以确认的施工方案、现场条件及合同约定为准。硬装按标准工序归并为 8 个节点，不含定制柜安装（定制产品线单独跟踪）。</div>
- </div></template>
-<template id="tpl-hard-4"><div class="dbody">
- <div class="dtop"><span class="badge prog">◉ 进行中</span><span class="dtop-date">从开工准备到竣工验收的全工序</span></div>
- <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">完成防水施工与闭水试验，组织水电、防水隐蔽验收，合格后进入泥瓦工序。</p>
- <div class="dflowhint dmerge"><span>包含子环节</span><b>防水工程（含闭水试验） · 隐蔽验收（水电、防水）</b></div>
- <div class="dfields">
-  <div><span>计划日期</span><b>12-15 ~ 12-19</b></div>
-  <div><span>实际日期</span><b>12-15 ~ 进行中</b></div>
-  <div><span>负责班组</span><b>防水班组</b></div>
-  <div><span>验收责任人</span><b>质检员 / 项目负责人</b></div>
- </div>
- <div class="dflowhint"><span>所属业务线</span><b>硬装施工</b><span>从开工准备到竣工验收的全工序</span></div>
- <div class="dnote">示例说明：日期为演示排期；施工顺序与工期以确认的施工方案、现场条件及合同约定为准。硬装按标准工序归并为 8 个节点，不含定制柜安装（定制产品线单独跟踪）。</div>
- </div></template>
-<template id="tpl-hard-5"><div class="dbody">
- <div class="dtop"><span class="badge wait">○ 待开始</span><span class="dtop-date">从开工准备到竣工验收的全工序</span></div>
- <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">完成墙地砖铺贴、找平、木作与吊顶施工，同步做好成品保护。</p>
- <div class="dflowhint dmerge"><span>包含子环节</span><b>泥瓦工程 · 木作吊顶</b></div>
- <div class="dfields">
-  <div><span>计划日期</span><b>12-20 ~ 12-27</b></div>
-  <div><span>实际日期</span><b>—</b></div>
-  <div><span>负责班组</span><b>泥瓦班组 / 木作班组</b></div>
-  <div><span>验收责任人</span><b>质检员</b></div>
- </div>
- <div class="dflowhint"><span>所属业务线</span><b>硬装施工</b><span>从开工准备到竣工验收的全工序</span></div>
- <div class="dnote">示例说明：日期为演示排期；施工顺序与工期以确认的施工方案、现场条件及合同约定为准。硬装按标准工序归并为 8 个节点，不含定制柜安装（定制产品线单独跟踪）。</div>
- </div></template>
-<template id="tpl-hard-6"><div class="dbody">
- <div class="dtop"><span class="badge wait">○ 待开始</span><span class="dtop-date">从开工准备到竣工验收的全工序</span></div>
- <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">完成基层处理、腻子与底漆面漆施工，控制平整度、垂直度与色差。</p>
- <div class="dflowhint dmerge"><span>包含子环节</span><b>涂料工程</b></div>
- <div class="dfields">
-  <div><span>计划日期</span><b>12-28 ~ 01-05</b></div>
-  <div><span>实际日期</span><b>—</b></div>
-  <div><span>负责班组</span><b>涂料班组</b></div>
-  <div><span>验收责任人</span><b>质检员</b></div>
- </div>
- <div class="dflowhint"><span>所属业务线</span><b>硬装施工</b><span>从开工准备到竣工验收的全工序</span></div>
- <div class="dnote">示例说明：日期为演示排期；施工顺序与工期以确认的施工方案、现场条件及合同约定为准。硬装按标准工序归并为 8 个节点，不含定制柜安装（定制产品线单独跟踪）。</div>
- </div></template>
-<template id="tpl-hard-7"><div class="dbody">
- <div class="dtop"><span class="badge wait">○ 待开始</span><span class="dtop-date">从开工准备到竣工验收的全工序</span></div>
- <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">完成门窗、地板、石材安装及收口；定制柜不计入本节点。</p>
- <div class="dflowhint dmerge"><span>包含子环节</span><b>安装工程（门窗／地板／石材，不含定制柜）</b></div>
- <div class="dfields">
-  <div><span>计划日期</span><b>01-06 ~ 01-09</b></div>
-  <div><span>实际日期</span><b>—</b></div>
-  <div><span>负责班组</span><b>安装班组</b></div>
-  <div><span>验收责任人</span><b>质检员</b></div>
- </div>
- <div class="dflowhint"><span>所属业务线</span><b>硬装施工</b><span>从开工准备到竣工验收的全工序</span></div>
- <div class="dnote">示例说明：日期为演示排期；施工顺序与工期以确认的施工方案、现场条件及合同约定为准。硬装按标准工序归并为 8 个节点，不含定制柜安装（定制产品线单独跟踪）。</div>
- </div></template>
-<template id="tpl-hard-8"><div class="dbody">
- <div class="dtop"><span class="badge wait">○ 待开始</span><span class="dtop-date">从开工准备到竣工验收的全工序</span></div>
- <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">组织中期验收与竣工验收，汇总问题清单并复验确认，随后进入开荒保洁与交付。</p>
- <div class="dflowhint dmerge"><span>包含子环节</span><b>中期验收 · 竣工验收</b></div>
- <div class="dfields">
-  <div><span>计划日期</span><b>01-10 ~ 01-12</b></div>
-  <div><span>实际日期</span><b>—</b></div>
-  <div><span>负责班组</span><b>项目组</b></div>
-  <div><span>验收责任人</span><b>项目负责人 / 客户</b></div>
- </div>
- <div class="dflowhint"><span>所属业务线</span><b>硬装施工</b><span>从开工准备到竣工验收的全工序</span></div>
- <div class="dnote">示例说明：日期为演示排期；施工顺序与工期以确认的施工方案、现场条件及合同约定为准。硬装按标准工序归并为 8 个节点，不含定制柜安装（定制产品线单独跟踪）。</div>
- </div></template>
-<template id="tpl-custom"><div class="dbody">
- <div class="dfields dfields-3">
- <div><span>计划周期</span><b>2026-11-29 → 2027-01-09</b></div>
- <div><span>已完成</span><b>5 / 7</b></div>
- <div><span>当前状态</span><b>定制产品待安装</b></div>
-</div>
-<div class="dbar"><i style="width:71%"></i></div>
- <p class="dlead">从选型定版到排产、到货、安装，拆成 7 个子环节全程可查。点开任一子环节，可看计划与实际日期、负责团队和验收人。</p>
- <div class="drows"><button type="button" class="drow" data-open="custom-1">
- <span class="drow-no done">✓</span>
- <span class="drow-main"><b>选型定版（款式／板材／五金／尺寸）</b><small>计划 11-29 · 实际 11-29</small></span>
- <span class="badge done">已完成</span><span class="drow-chev">›</span>
- </button><button type="button" class="drow" data-open="custom-2">
- <span class="drow-no done">✓</span>
- <span class="drow-main"><b>下单（拆单发厂）</b><small>计划 11-30 · 实际 11-30</small></span>
- <span class="badge done">已完成</span><span class="drow-chev">›</span>
- </button><button type="button" class="drow" data-open="custom-3">
- <span class="drow-no done">✓</span>
- <span class="drow-main"><b>排产（工厂生产）</b><small>计划 12-01 ~ 12-10 · 实际 12-01 ~ 12-11</small></span>
- <span class="badge done">已完成</span><span class="drow-chev">›</span>
- </button><button type="button" class="drow" data-open="custom-4">
- <span class="drow-no done">✓</span>
- <span class="drow-main"><b>发货（厂家发货）</b><small>计划 12-12 · 实际 12-12</small></span>
- <span class="badge done">已完成</span><span class="drow-chev">›</span>
- </button><button type="button" class="drow" data-open="custom-5">
- <span class="drow-no done">✓</span>
- <span class="drow-main"><b>到货验收</b><small>计划 12-15 · 实际 12-15</small></span>
- <span class="badge done">已完成</span><span class="drow-chev">›</span>
- </button><button type="button" class="drow" data-open="custom-6">
- <span class="drow-no wait">6</span>
- <span class="drow-main"><b>柜体安装</b><small>计划 01-06 ~ 01-08 · 实际 —</small></span>
- <span class="badge wait">待开始</span><span class="drow-chev">›</span>
- </button><button type="button" class="drow" data-open="custom-7">
- <span class="drow-no wait">7</span>
- <span class="drow-main"><b>柜体交付验收</b><small>计划 01-09 · 实际 —</small></span>
- <span class="badge wait">待开始</span><span class="drow-chev">›</span>
- </button></div>
- <div class="dnote">示例排期，具体节点以合同、定版清单及实际排期为准。</div>
- </div></template>
-<template id="tpl-custom-1"><div class="dbody">
- <div class="dtop"><span class="badge done">✓ 已完成</span><span class="dtop-date">柜体（款式／板材／五金／尺寸）</span></div>
- <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">确认柜体款式、板材、五金和尺寸，形成定版清单。</p>
- 
- <div class="dfields">
-  <div><span>计划日期</span><b>11-29</b></div>
-  <div><span>实际日期</span><b>11-29</b></div>
-  <div><span>负责团队</span><b>定制产品组</b></div>
-  <div><span>验收责任人</span><b>业主确认</b></div>
- </div>
- <div class="dflowhint"><span>所属业务线</span><b>定制产品</b><span>柜体（款式／板材／五金／尺寸）</span></div>
- <div class="dnote">示例排期，具体节点以合同、定版清单及实际排期为准。</div>
- </div></template>
-<template id="tpl-custom-2"><div class="dbody">
- <div class="dtop"><span class="badge done">✓ 已完成</span><span class="dtop-date">柜体（款式／板材／五金／尺寸）</span></div>
- <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">完成拆单并提交工厂，确认下单内容与交期。</p>
- 
- <div class="dfields">
-  <div><span>计划日期</span><b>11-30</b></div>
-  <div><span>实际日期</span><b>11-30</b></div>
-  <div><span>负责团队</span><b>定制产品组</b></div>
-  <div><span>验收责任人</span><b>项目负责人</b></div>
- </div>
- <div class="dflowhint"><span>所属业务线</span><b>定制产品</b><span>柜体（款式／板材／五金／尺寸）</span></div>
- <div class="dnote">示例排期，具体节点以合同、定版清单及实际排期为准。</div>
- </div></template>
-<template id="tpl-custom-3"><div class="dbody">
- <div class="dtop"><span class="badge done">✓ 已完成</span><span class="dtop-date">柜体（款式／板材／五金／尺寸）</span></div>
- <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">工厂按订单排产，生产完成后安排发货。</p>
- 
- <div class="dfields">
-  <div><span>计划日期</span><b>12-01 ~ 12-10</b></div>
-  <div><span>实际日期</span><b>12-01 ~ 12-11</b></div>
-  <div><span>负责团队</span><b>定制厂家</b></div>
-  <div><span>验收责任人</span><b>项目负责人</b></div>
- </div>
- <div class="dflowhint"><span>所属业务线</span><b>定制产品</b><span>柜体（款式／板材／五金／尺寸）</span></div>
- <div class="dnote">示例排期，具体节点以合同、定版清单及实际排期为准。</div>
- </div></template>
-<template id="tpl-custom-4"><div class="dbody">
- <div class="dtop"><span class="badge done">✓ 已完成</span><span class="dtop-date">柜体（款式／板材／五金／尺寸）</span></div>
- <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">厂家发货，物流在途可跟踪。</p>
- 
- <div class="dfields">
-  <div><span>计划日期</span><b>12-12</b></div>
-  <div><span>实际日期</span><b>12-12</b></div>
-  <div><span>负责团队</span><b>定制厂家</b></div>
-  <div><span>验收责任人</span><b>项目负责人</b></div>
- </div>
- <div class="dflowhint"><span>所属业务线</span><b>定制产品</b><span>柜体（款式／板材／五金／尺寸）</span></div>
- <div class="dnote">示例排期，具体节点以合同、定版清单及实际排期为准。</div>
- </div></template>
-<template id="tpl-custom-5"><div class="dbody">
- <div class="dtop"><span class="badge done">✓ 已完成</span><span class="dtop-date">柜体（款式／板材／五金／尺寸）</span></div>
- <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">到货后核对板材、五金、数量与外观，确认无误后进入安装排期。</p>
- 
- <div class="dfields">
-  <div><span>计划日期</span><b>12-15</b></div>
-  <div><span>实际日期</span><b>12-15</b></div>
-  <div><span>负责团队</span><b>定制产品组</b></div>
-  <div><span>验收责任人</span><b>质检员</b></div>
- </div>
- <div class="dflowhint"><span>所属业务线</span><b>定制产品</b><span>柜体（款式／板材／五金／尺寸）</span></div>
- <div class="dnote">示例排期，具体节点以合同、定版清单及实际排期为准。</div>
- </div></template>
-<template id="tpl-custom-6"><div class="dbody">
- <div class="dtop"><span class="badge wait">○ 待开始</span><span class="dtop-date">柜体（款式／板材／五金／尺寸）</span></div>
- <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">硬装涂料与硬装安装完成后，安装班组按排期完成柜体安装和收口，并同步更新进度。</p>
- 
- <div class="dfields">
-  <div><span>计划日期</span><b>01-06 ~ 01-08</b></div>
-  <div><span>实际日期</span><b>—</b></div>
-  <div><span>负责团队</span><b>安装班组</b></div>
-  <div><span>验收责任人</span><b>项目负责人</b></div>
- </div>
- <div class="dflowhint"><span>所属业务线</span><b>定制产品</b><span>柜体（款式／板材／五金／尺寸）</span></div>
- <div class="dnote">示例排期，具体节点以合同、定版清单及实际排期为准。</div>
- </div></template>
-<template id="tpl-custom-7"><div class="dbody">
- <div class="dtop"><span class="badge wait">○ 待开始</span><span class="dtop-date">柜体（款式／板材／五金／尺寸）</span></div>
- <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">按定版清单逐项验收柜体安装质量，确认后交付。</p>
- 
- <div class="dfields">
-  <div><span>计划日期</span><b>01-09</b></div>
-  <div><span>实际日期</span><b>—</b></div>
-  <div><span>负责团队</span><b>定制产品组</b></div>
-  <div><span>验收责任人</span><b>项目负责人 / 客户</b></div>
- </div>
- <div class="dflowhint"><span>所属业务线</span><b>定制产品</b><span>柜体（款式／板材／五金／尺寸）</span></div>
- <div class="dnote">示例排期，具体节点以合同、定版清单及实际排期为准。</div>
- </div></template>
-<template id="tpl-soft"><div class="dbody">
- <div class="dfields dfields-3">
- <div><span>计划周期</span><b>2026-11-29 → 2027-01-11</b></div>
- <div><span>已完成</span><b>2 / 7</b></div>
- <div><span>当前状态</span><b>生产与备货中</b></div>
-</div>
-<div class="dbar"><i style="width:29%"></i></div>
- <p class="dlead">从选品定版到生产备货、到场、安装摆场，拆成 7 个子环节全程可查。点开任一子环节，可看计划与实际日期、负责团队和验收人。</p>
- <div class="drows"><button type="button" class="drow" data-open="soft-1">
- <span class="drow-no done">✓</span>
- <span class="drow-main"><b>软装选品定版（家具／窗帘）</b><small>计划 11-29 · 实际 11-29</small></span>
- <span class="badge done">已完成</span><span class="drow-chev">›</span>
- </button><button type="button" class="drow" data-open="soft-2">
- <span class="drow-no done">✓</span>
- <span class="drow-main"><b>软装下单（家具、窗帘）</b><small>计划 12-01 · 实际 12-01</small></span>
- <span class="badge done">已完成</span><span class="drow-chev">›</span>
- </button><button type="button" class="drow" data-open="soft-3">
- <span class="drow-no prog">3</span>
- <span class="drow-main"><b>生产与备货（家具排产、窗帘加工）</b><small>计划 12-02 ~ 12-25 · 实际 12-02 ~ 进行中</small></span>
- <span class="badge prog">进行中</span><span class="drow-chev">›</span>
- </button><button type="button" class="drow" data-open="soft-4">
- <span class="drow-no wait">4</span>
- <span class="drow-main"><b>发货与到场</b><small>计划 01-07 · 实际 —</small></span>
- <span class="badge wait">待开始</span><span class="drow-chev">›</span>
- </button><button type="button" class="drow" data-open="soft-5">
- <span class="drow-no wait">5</span>
- <span class="drow-main"><b>到货验收</b><small>计划 01-08 · 实际 —</small></span>
- <span class="badge wait">待开始</span><span class="drow-chev">›</span>
- </button><button type="button" class="drow" data-open="soft-6">
- <span class="drow-no wait">6</span>
- <span class="drow-main"><b>安装摆场（家具、窗帘）</b><small>计划 01-10 ~ 01-11 · 实际 —</small></span>
- <span class="badge wait">待开始</span><span class="drow-chev">›</span>
- </button><button type="button" class="drow" data-open="soft-7">
- <span class="drow-no wait">7</span>
- <span class="drow-main"><b>软装验收</b><small>计划 01-11 · 实际 —</small></span>
- <span class="badge wait">待开始</span><span class="drow-chev">›</span>
- </button></div>
- <div class="dnote">示例排期，具体节点以合同、选品定版清单及实际排期为准。</div>
- </div></template>
-<template id="tpl-soft-1"><div class="dbody">
- <div class="dtop"><span class="badge done">✓ 已完成</span><span class="dtop-date">家具 · 窗帘</span></div>
- <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">确认家具款式、面料与窗帘材质、颜色等选品内容。</p>
- 
- <div class="dfields">
-  <div><span>计划日期</span><b>11-29</b></div>
-  <div><span>实际日期</span><b>11-29</b></div>
-  <div><span>负责团队</span><b>软装设计组</b></div>
-  <div><span>验收 / 确认人</span><b>业主确认</b></div>
- </div>
- <div class="dflowhint"><span>所属业务线</span><b>软装</b><span>家具 · 窗帘</span></div>
- <div class="dnote">示例排期，具体节点以合同、选品定版清单及实际排期为准。</div>
- </div></template>
-<template id="tpl-soft-2"><div class="dbody">
- <div class="dtop"><span class="badge done">✓ 已完成</span><span class="dtop-date">家具 · 窗帘</span></div>
- <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">按定版清单下单家具、窗帘，确认交期。</p>
- 
- <div class="dfields">
-  <div><span>计划日期</span><b>12-01</b></div>
-  <div><span>实际日期</span><b>12-01</b></div>
-  <div><span>负责团队</span><b>软装项目组</b></div>
-  <div><span>验收 / 确认人</span><b>项目负责人</b></div>
- </div>
- <div class="dflowhint"><span>所属业务线</span><b>软装</b><span>家具 · 窗帘</span></div>
- <div class="dnote">示例排期，具体节点以合同、选品定版清单及实际排期为准。</div>
- </div></template>
-<template id="tpl-soft-3"><div class="dbody">
- <div class="dtop"><span class="badge prog">◉ 进行中</span><span class="dtop-date">家具 · 窗帘</span></div>
- <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">家具工厂排产、窗帘加工，完成后进入发货。</p>
- 
- <div class="dfields">
-  <div><span>计划日期</span><b>12-02 ~ 12-25</b></div>
-  <div><span>实际日期</span><b>12-02 ~ 进行中</b></div>
-  <div><span>负责团队</span><b>软装供应商</b></div>
-  <div><span>验收 / 确认人</span><b>软装项目组</b></div>
- </div>
- <div class="dflowhint"><span>所属业务线</span><b>软装</b><span>家具 · 窗帘</span></div>
- <div class="dnote">示例排期，具体节点以合同、选品定版清单及实际排期为准。</div>
- </div></template>
-<template id="tpl-soft-4"><div class="dbody">
- <div class="dtop"><span class="badge wait">○ 待开始</span><span class="dtop-date">家具 · 窗帘</span></div>
- <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">软装货物发货并送达现场，同步到场时间。</p>
- 
- <div class="dfields">
-  <div><span>计划日期</span><b>01-07</b></div>
-  <div><span>实际日期</span><b>—</b></div>
-  <div><span>负责团队</span><b>软装物流</b></div>
-  <div><span>验收 / 确认人</span><b>软装项目组</b></div>
- </div>
- <div class="dflowhint"><span>所属业务线</span><b>软装</b><span>家具 · 窗帘</span></div>
- <div class="dnote">示例排期，具体节点以合同、选品定版清单及实际排期为准。</div>
- </div></template>
-<template id="tpl-soft-5"><div class="dbody">
- <div class="dtop"><span class="badge wait">○ 待开始</span><span class="dtop-date">家具 · 窗帘</span></div>
- <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">到货后核对品类、数量、颜色与外观。</p>
- 
- <div class="dfields">
-  <div><span>计划日期</span><b>01-08</b></div>
-  <div><span>实际日期</span><b>—</b></div>
-  <div><span>负责团队</span><b>软装项目组</b></div>
-  <div><span>验收 / 确认人</span><b>质检员</b></div>
- </div>
- <div class="dflowhint"><span>所属业务线</span><b>软装</b><span>家具 · 窗帘</span></div>
- <div class="dnote">示例排期，具体节点以合同、选品定版清单及实际排期为准。</div>
- </div></template>
-<template id="tpl-soft-6"><div class="dbody">
- <div class="dtop"><span class="badge wait">○ 待开始</span><span class="dtop-date">家具 · 窗帘</span></div>
- <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">家具、窗帘进场安装与摆场，调整到位。</p>
- 
- <div class="dfields">
-  <div><span>计划日期</span><b>01-10 ~ 01-11</b></div>
-  <div><span>实际日期</span><b>—</b></div>
-  <div><span>负责团队</span><b>软装安装组</b></div>
-  <div><span>验收 / 确认人</span><b>项目负责人</b></div>
- </div>
- <div class="dflowhint"><span>所属业务线</span><b>软装</b><span>家具 · 窗帘</span></div>
- <div class="dnote">示例排期，具体节点以合同、选品定版清单及实际排期为准。</div>
- </div></template>
-<template id="tpl-soft-7"><div class="dbody">
- <div class="dtop"><span class="badge wait">○ 待开始</span><span class="dtop-date">家具 · 窗帘</span></div>
- <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">按选品清单验收软装安装与摆场效果，确认后交付。</p>
- 
- <div class="dfields">
-  <div><span>计划日期</span><b>01-11</b></div>
-  <div><span>实际日期</span><b>—</b></div>
-  <div><span>负责团队</span><b>软装设计组</b></div>
-  <div><span>验收 / 确认人</span><b>项目负责人 / 客户</b></div>
- </div>
- <div class="dflowhint"><span>所属业务线</span><b>软装</b><span>家具 · 窗帘</span></div>
- <div class="dnote">示例排期，具体节点以合同、选品定版清单及实际排期为准。</div>
- </div></template>
-<template id="tpl-delivery"><div class="dbody">
- <div class="dfields dfields-3">
- <div><span>计划周期</span><b>2027-01-12 → 2027-01-15</b></div>
- <div><span>已完成</span><b>0 / 3</b></div>
- <div><span>当前状态</span><b>待开始</b></div>
-</div>
- <p class="dlead">三条业务线安装完成后统一收尾：开荒保洁（精开荒）、业主验收签字、交付售后与保修登记。点开任一子环节，可看计划与实际日期、负责团队和验收人。</p>
- <div class="drows"><button type="button" class="drow" data-open="delivery-1">
- <span class="drow-no wait">1</span>
- <span class="drow-main"><b>开荒保洁（精开荒）</b><small>计划 01-12 ~ 01-13 · 实际 —</small></span>
- <span class="badge wait">待开始</span><span class="drow-chev">›</span>
- </button><button type="button" class="drow" data-open="delivery-2">
- <span class="drow-no wait">2</span>
- <span class="drow-main"><b>业主验收签字（整体竣工验收）</b><small>计划 01-14 · 实际 —</small></span>
- <span class="badge wait">待开始</span><span class="drow-chev">›</span>
- </button><button type="button" class="drow" data-open="delivery-3">
- <span class="drow-no wait">3</span>
- <span class="drow-main"><b>交付售后（保修登记）</b><small>计划 01-15 · 实际 —</small></span>
- <span class="badge wait">待开始</span><span class="drow-chev">›</span>
- </button></div>
- <div class="dnote">示例说明：收尾时间以三条线实际安装完成时间及合同约定为准；本页为演示数据。</div>
- </div></template>
-<template id="tpl-delivery-1"><div class="dbody">
- <div class="dtop"><span class="badge wait">○ 待开始</span><span class="dtop-date">开荒保洁 · 业主验收签字 · 交付售后</span></div>
- <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">硬装、定制柜、软装三条线安装完成后，统一进行全屋精细保洁。</p>
- 
- <div class="dfields">
-  <div><span>计划日期</span><b>01-12 ~ 01-13</b></div>
-  <div><span>实际日期</span><b>—</b></div>
-  <div><span>负责团队</span><b>保洁班组</b></div>
-  <div><span>验收责任人</span><b>项目负责人</b></div>
- </div>
- <div class="dflowhint"><span>所属业务线</span><b>收尾交付</b><span>开荒保洁 · 业主验收签字 · 交付售后</span></div>
- <div class="dnote">示例说明：收尾时间以三条线实际安装完成时间及合同约定为准；本页为演示数据。</div>
- </div></template>
-<template id="tpl-delivery-2"><div class="dbody">
- <div class="dtop"><span class="badge wait">○ 待开始</span><span class="dtop-date">开荒保洁 · 业主验收签字 · 交付售后</span></div>
- <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">汇总三条线的专项验收结果，由业主逐项验收并签字确认。</p>
- 
- <div class="dfields">
-  <div><span>计划日期</span><b>01-14</b></div>
-  <div><span>实际日期</span><b>—</b></div>
-  <div><span>负责团队</span><b>项目组</b></div>
-  <div><span>验收责任人</span><b>项目负责人 / 客户</b></div>
- </div>
- <div class="dflowhint"><span>所属业务线</span><b>收尾交付</b><span>开荒保洁 · 业主验收签字 · 交付售后</span></div>
- <div class="dnote">示例说明：收尾时间以三条线实际安装完成时间及合同约定为准；本页为演示数据。</div>
- </div></template>
-<template id="tpl-delivery-3"><div class="dbody">
- <div class="dtop"><span class="badge wait">○ 待开始</span><span class="dtop-date">开荒保洁 · 业主验收签字 · 交付售后</span></div>
- <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">整体竣工验收通过后办理交付并登记保修，后续售后记录可查。</p>
- 
- <div class="dfields">
-  <div><span>计划日期</span><b>01-15</b></div>
-  <div><span>实际日期</span><b>—</b></div>
-  <div><span>负责团队</span><b>售后组</b></div>
-  <div><span>验收责任人</span><b>项目负责人</b></div>
- </div>
- <div class="dflowhint"><span>所属业务线</span><b>收尾交付</b><span>开荒保洁 · 业主验收签字 · 交付售后</span></div>
- <div class="dnote">示例说明：收尾时间以三条线实际安装完成时间及合同约定为准；本页为演示数据。</div>
- </div></template>
-
-<div class="overlay" id="overlay" hidden role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
- <div class="sheet" id="sheet" tabindex="-1">
-  <div class="sheet-head">
-   <div class="sheet-headtxt"><div class="sheet-kicker" id="sheetKicker"></div><h2 id="sheetTitle"></h2></div>
-   <button type="button" class="sheet-close" id="sheetClose" aria-label="关闭">×</button>
-  </div>
-  <div class="sheet-body" id="sheetBody"></div>
-  <div class="sheet-foot" id="sheetFoot" hidden>
-   <button type="button" class="navbtn" id="navPrev"><small>‹ 上一环节</small><b></b></button>
-   <button type="button" class="navbtn next" id="navNext"><small>下一环节 ›</small><b></b></button>
-  </div>
- </div>
-</div>
-
-<script>
+</style></head><body><header class="hero" id="top"><div class="wrap"><div class="topbar"><div class="brand"><span class="mark">家</span>家宏装饰</div><div class="topnote">透明交付　·　BUSINESS FLOW DEMO　·　V4.0</div></div><div class="hero-grid"><div><div class="eyebrow">PROCESS TRANSPARENCY · 全流程可查</div><h1>从签约到交付，<br><em>每一步都看得见。</em></h1><p class="lead">签约前只确认两件事：需求确认、方案报价确认。签约后按采购下单 → 施工进度 → 质量验收 → 交付售后四段推进；点开任意阶段或具体环节，就能看到计划日期、实际日期、负责班组、验收责任人、状态和留痕。</p></div><div class="project"><span class="demo-tag">演示页面 · 示例数据</span><h2>示例项目</h2><div class="pname">观岚二期森屿 · 131㎡ 全屋套餐</div><dl class="pmeta"><div class="pm"><dt>当前阶段</dt><dd>施工进度 · 防水与闭水施工中</dd></div><div class="pm"><dt>演示基准日</dt><dd>2026-12-18</dd></div><div class="pm"><dt>计划周期</dt><dd>2026-11-18 → 2027-01-15</dd></div><div class="pm"><dt>当前里程碑</dt><dd>闭水试验进行中，计划 12-19 验收</dd></div></dl></div></div></div></header><main><section id="overview" aria-labelledby="overviewTitle"><div class="wrap"><div class="sec-head"><div class="sec-no">PROCESS OVERVIEW · 全流程总览</div><h2 class="sec-t" id="overviewTitle">一张图看全流程，点开任意阶段或环节都能看细节</h2><div class="sec-sub">签约前 2 步 → 正式签约 → 采购下单（6 个节点）→ 施工进度（7 个环节）→ 质量验收（4 项验收）→ 交付售后。共 24 个可点开环节；点开后可见计划日期、实际日期、负责班组、验收责任人、状态与留痕。</div></div><div class="flow-panel"><div class="group-label"><span class="gl-no">A</span>签约前<em>只做两步确认，把需求和费用确认清楚</em></div><div class="preflow"><button type="button" class="precard" data-open="pre-1"><div class="pc-top"><span class="pnum">01</span><span class="badge done">✓ 已完成</span></div><h3>需求确认</h3><p>量房复尺、需求问卷，确认空间清单、套餐范围与关注重点。</p><div class="pc-foot"><span>确认日期　<b>2026-11-18</b></span><span class="go">点击查看 ›</span></div></button><div class="flowarrow" aria-hidden="true">›</div><button type="button" class="precard" data-open="pre-2"><div class="pc-top"><span class="pnum">02</span><span class="badge done">✓ 已完成</span></div><h3>方案报价确认</h3><p>方案与选品建议，逐项核对产品清单、费用与交付范围。</p><div class="pc-foot"><span>确认日期　<b>2026-11-24</b></span><span class="go">点击查看 ›</span></div></button></div><button type="button" class="signbar" data-open="sign"><span class="sign-ico">✓</span><span class="sign-main"><b>正式签约　2026-11-28</b><small>从这一刻起，后续每一步都可查、有人负责、有记录</small></span><span class="go">点击查看 ›</span></button><div class="group-label mt"><span class="gl-no">B</span>签约后<em>采购下单 → 施工进度 → 质量验收 → 交付售后，按一条线看全程</em></div><div class="phases"><article class="phase"><button type="button" class="phase-head" data-open="purchase"><div class="ph-top"><span class="pnum">阶段 01</span><span class="badge prog">◉ 进行中 4 / 6</span></div><h3>采购下单</h3><div class="ph-sub">定制柜与软装：接单 → 排产 → 发货 → 到货 → 安装 → 安装完成。</div><div class="ph-stat"><b>已完成 4 / 6 · 当前：待安装（计划 01-06 进场）</b><span>下一节点：安装（计划 01-06 开始）</span></div><span class="ph-view">查看本阶段 6 个节点 ›</span></button><div class="chips" aria-label="采购下单具体环节，点击查看详情"><button type="button" class="chip done" data-open="purchase-1"><i></i>接单</button><button type="button" class="chip done" data-open="purchase-2"><i></i>排产</button><button type="button" class="chip done" data-open="purchase-3"><i></i>发货</button><button type="button" class="chip done" data-open="purchase-4"><i></i>到货</button><button type="button" class="chip wait" data-open="purchase-5"><i></i>安装</button><button type="button" class="chip wait" data-open="purchase-6"><i></i>安装完成</button></div></article><article class="phase"><button type="button" class="phase-head" data-open="build"><div class="ph-top"><span class="pnum">阶段 02</span><span class="badge prog">◉ 进行中 3 / 7</span></div><h3>施工进度</h3><div class="ph-sub">从开工准备到硬装安装，按标准施工工序推进；每道工序有计划、有班组、有验收。</div><div class="ph-stat"><b>已完成 3 / 7 · 当前：防水与闭水施工中</b><span>下一环节：泥木吊顶（计划 12-20 开始）</span></div><span class="ph-view">查看本阶段 7 个环节 ›</span></button><div class="chips" aria-label="施工进度具体环节，点击查看详情"><button type="button" class="chip done" data-open="build-1"><i></i>开工准备</button><button type="button" class="chip done" data-open="build-2"><i></i>拆除</button><button type="button" class="chip done" data-open="build-3"><i></i>水电</button><button type="button" class="chip prog" data-open="build-4"><i></i>防水与闭水</button><button type="button" class="chip wait" data-open="build-5"><i></i>泥木吊顶</button><button type="button" class="chip wait" data-open="build-6"><i></i>涂料</button><button type="button" class="chip wait" data-open="build-7"><i></i>硬装安装</button></div></article><article class="phase"><button type="button" class="phase-head" data-open="qc"><div class="ph-top"><span class="pnum">阶段 03</span><span class="badge prog">◉ 进行中 1 / 4</span></div><h3>质量验收</h3><div class="ph-sub">隐蔽工程验收、防水与闭水验收、泥木吊顶验收、竣工验收，逐项留痕。</div><div class="ph-stat"><b>已完成 1 / 4 · 当前：防水与闭水验收（闭水试验中）</b><span>下一验收：泥木吊顶验收（计划 12-27）</span></div><span class="ph-view">查看本阶段 4 项验收 ›</span></button><div class="chips" aria-label="质量验收具体环节，点击查看详情"><button type="button" class="chip done" data-open="qc-1"><i></i>隐蔽验收</button><button type="button" class="chip prog" data-open="qc-2"><i></i>防水与闭水验收</button><button type="button" class="chip wait" data-open="qc-3"><i></i>泥木吊顶验收</button><button type="button" class="chip wait" data-open="qc-4"><i></i>竣工验收</button></div></article><article class="phase"><button type="button" class="phase-head" data-open="aftercare"><div class="ph-top"><span class="pnum">阶段 04</span><span class="badge wait">○ 待开始</span></div><h3>交付售后</h3><div class="ph-sub">开荒保洁 → 业主验收签字 → 交付售后（保修登记），全部完成后统一收尾。</div><div class="ph-stat"><b>待开始 · 计划 01-12 ~ 01-15</b><span>需采购安装与硬装全部完成</span></div><span class="ph-view">查看交付售后 ›</span></button><ul class="aftercare-list"><li>开荒保洁（精开荒）</li><li>业主验收签字（整体竣工验收）</li><li>交付售后（保修登记）</li></ul></article></div><div class="legend"><span><i style="background:#2f6b55"></i>已完成</span><span><i style="background:#b57535"></i>进行中</span><span><i style="background:#c5cbc6"></i>待开始</span><span>共 24 个可点开环节</span><span>演示基准日 2026-12-18</span></div></div><div class="teaser"><b>怎么查？</b>点任意阶段或环节，当前页会弹出详情；底部可用「上一环节／下一环节」连续查看，也可以点开阶段里的具体环节。</div></div></section></main><footer><div class="wrap"><div class="foot-in"><span>本页为演示页面（示例数据，不代表真实客户项目）；日期、班组、验收人与留痕以实际项目记录及合同为准。</span><span>V4.0 · 24 个可点开环节 · 更新 2026-12-19</span></div></div></footer><div class="overlay" id="overlay" hidden role="dialog" aria-modal="true" aria-labelledby="sheetTitle"><div class="sheet" id="sheet" tabindex="-1"><div class="sheet-head"><div class="sheet-headtxt"><div class="sheet-kicker" id="sheetKicker"></div><h2 id="sheetTitle"></h2></div><button type="button" class="sheet-close" id="sheetClose" aria-label="关闭" data-close="1">×</button></div><div class="sheet-body" id="sheetBody"></div><div class="sheet-foot" id="sheetFoot"><button type="button" class="navbtn" id="navPrev"><small>‹ 上一环节</small><b></b></button><button type="button" class="navbtn next" id="navNext"><small>下一环节 ›</small><b></b></button></div></div></div><script>
 (function(){
- const META = {"pre-1": {"title": "需求确认", "kicker": "签约前 · 第 01 步", "group": "pre", "idx": 0}, "pre-2": {"title": "方案报价确认", "kicker": "签约前 · 第 02 步", "group": "pre", "idx": 1}, "sign": {"title": "正式签约", "kicker": "里程碑 · MILESTONE"}, "hard": {"title": "硬装施工", "kicker": "线 01 · 从开工准备到竣工验收的全工序"}, "hard-1": {"title": "开工准备（材料下单·到货验收·进场交底）", "kicker": "硬装施工 · 子环节 01 / 08", "group": "hard", "idx": 0}, "hard-2": {"title": "拆除工程", "kicker": "硬装施工 · 子环节 02 / 08", "group": "hard", "idx": 1}, "hard-3": {"title": "水电工程", "kicker": "硬装施工 · 子环节 03 / 08", "group": "hard", "idx": 2}, "hard-4": {"title": "防水工程（含闭水试验、隐蔽验收）", "kicker": "硬装施工 · 子环节 04 / 08", "group": "hard", "idx": 3}, "hard-5": {"title": "泥木工程（泥瓦工程、木作吊顶）", "kicker": "硬装施工 · 子环节 05 / 08", "group": "hard", "idx": 4}, "hard-6": {"title": "涂料工程", "kicker": "硬装施工 · 子环节 06 / 08", "group": "hard", "idx": 5}, "hard-7": {"title": "安装工程（门窗、地板、石材，不含定制柜）", "kicker": "硬装施工 · 子环节 07 / 08", "group": "hard", "idx": 6}, "hard-8": {"title": "竣工验收（中期验收、竣工验收）", "kicker": "硬装施工 · 子环节 08 / 08", "group": "hard", "idx": 7}, "custom": {"title": "定制产品", "kicker": "线 02 · 柜体（款式／板材／五金／尺寸）"}, "custom-1": {"title": "选型定版（款式／板材／五金／尺寸）", "kicker": "定制产品 · 子环节 01 / 07", "group": "custom", "idx": 0}, "custom-2": {"title": "下单（拆单发厂）", "kicker": "定制产品 · 子环节 02 / 07", "group": "custom", "idx": 1}, "custom-3": {"title": "排产（工厂生产）", "kicker": "定制产品 · 子环节 03 / 07", "group": "custom", "idx": 2}, "custom-4": {"title": "发货（厂家发货）", "kicker": "定制产品 · 子环节 04 / 07", "group": "custom", "idx": 3}, "custom-5": {"title": "到货验收", "kicker": "定制产品 · 子环节 05 / 07", "group": "custom", "idx": 4}, "custom-6": {"title": "柜体安装", "kicker": "定制产品 · 子环节 06 / 07", "group": "custom", "idx": 5}, "custom-7": {"title": "柜体交付验收", "kicker": "定制产品 · 子环节 07 / 07", "group": "custom", "idx": 6}, "soft": {"title": "软装", "kicker": "线 03 · 家具 · 窗帘"}, "soft-1": {"title": "软装选品定版（家具／窗帘）", "kicker": "软装 · 子环节 01 / 07", "group": "soft", "idx": 0}, "soft-2": {"title": "软装下单（家具、窗帘）", "kicker": "软装 · 子环节 02 / 07", "group": "soft", "idx": 1}, "soft-3": {"title": "生产与备货（家具排产、窗帘加工）", "kicker": "软装 · 子环节 03 / 07", "group": "soft", "idx": 2}, "soft-4": {"title": "发货与到场", "kicker": "软装 · 子环节 04 / 07", "group": "soft", "idx": 3}, "soft-5": {"title": "到货验收", "kicker": "软装 · 子环节 05 / 07", "group": "soft", "idx": 4}, "soft-6": {"title": "安装摆场（家具、窗帘）", "kicker": "软装 · 子环节 06 / 07", "group": "soft", "idx": 5}, "soft-7": {"title": "软装验收", "kicker": "软装 · 子环节 07 / 07", "group": "soft", "idx": 6}, "delivery": {"title": "收尾交付", "kicker": "线 04 · 开荒保洁 · 业主验收签字 · 交付售后"}, "delivery-1": {"title": "开荒保洁（精开荒）", "kicker": "收尾交付 · 子环节 01 / 03", "group": "delivery", "idx": 0}, "delivery-2": {"title": "业主验收签字（整体竣工验收）", "kicker": "收尾交付 · 子环节 02 / 03", "group": "delivery", "idx": 1}, "delivery-3": {"title": "交付售后（保修登记）", "kicker": "收尾交付 · 子环节 03 / 03", "group": "delivery", "idx": 2}};
- const overlay=document.getElementById('overlay');
- const sheet=document.getElementById('sheet');
- const sheetBody=document.getElementById('sheetBody');
- const sheetKicker=document.getElementById('sheetKicker');
- const sheetTitle=document.getElementById('sheetTitle');
- const sheetFoot=document.getElementById('sheetFoot');
- const navPrev=document.getElementById('navPrev');
- const navNext=document.getElementById('navNext');
- const closeBtn=document.getElementById('sheetClose');
- let lastFocus=null;
+  "use strict";
+  var DATA = {"pre-1": {"key": "pre-1", "title": "需求确认", "kicker": "签约前 · 第 01 步", "status": "done", "plan": "2026-11-18", "actual": "2026-11-18", "team": "设计组 / 项目组", "owner": "业主确认", "trace": "需求确认单（业主签字）＋量房复尺记录", "what": "量房复尺、需求问卷：了解居住人口、生活习惯、收纳重点、风格偏好与入住时间，确认空间清单与套餐配置范围。", "sub": ["沟通居住人口、生活习惯、收纳重点、风格偏好、入住时间", "核对量房复尺数据，确认空间清单、套餐配置范围与不含项", "记录重点关注事项；需求确认清楚后再进入方案与报价确认"], "subTitle": "包含内容", "parent": null, "children": [], "note": "本页为演示示例数据，具体日期、班组与记录以真实项目确认及合同为准。"}, "pre-2": {"key": "pre-2", "title": "方案报价确认", "kicker": "签约前 · 第 02 步", "status": "done", "plan": "2026-11-24", "actual": "2026-11-24", "team": "设计组 / 商务组", "owner": "业主确认", "trace": "方案确认单＋报价确认单（业主签字）", "what": "按需求与户型出方案和选品建议，确认风格方向、产品配置与交付范围；逐项核对产品清单与费用，写清包含什么、用什么、做多少。", "sub": ["确认风格方向、空间方案与选品建议", "逐项核对产品清单与费用：包含什么、用什么、做多少", "确认交付范围与不含项，确认后进入正式签约"], "subTitle": "包含内容", "parent": null, "children": [], "note": "本页为演示示例数据，具体日期、班组与记录以真实项目确认及合同为准。"}, "sign": {"key": "sign", "title": "正式签约", "kicker": "里程碑 · MILESTONE", "status": "done", "plan": "2026-11-28", "actual": "2026-11-28", "team": "商务组 / 项目组", "owner": "业主 / 公司授权代表", "trace": "正式合同（双方签字盖章）＋配置清单附件＋项目建档记录", "what": "需求确认、方案报价确认完成后正式签约，项目启动。从这一刻起，采购下单、施工进度、质量验收、交付售后每一步都可查、有人负责、有记录。", "sub": ["合同附件：配置清单、施工范围、工期约定", "项目建档，明确项目负责人、各阶段负责班组与验收责任人", "按排期推进采购下单 → 施工进度 → 质量验收 → 交付售后"], "subTitle": "签约后做什么", "parent": null, "children": [], "note": "本页为演示示例数据，具体日期、班组与记录以真实项目确认及合同为准。"}, "purchase": {"key": "purchase", "title": "采购下单", "kicker": "阶段 01 · 采购下单", "status": "prog", "plan": "2026-11-30 → 2027-01-12", "actual": "已完成 4 / 6：接单、排产、发货、到货已完成；待安装", "team": "采购组 / 定制产品组 / 软装项目组", "owner": "项目负责人 / 业主确认（定版）", "trace": "采购下单确认单、排产计划表、发货单与物流单、到货验收单、安装确认单", "what": "定制柜与软装（家具、窗帘）从接单、排产、发货、到货到安装完成的时间轴：接单 → 排产 → 发货 → 到货 → 安装 → 安装完成。", "sub": ["六节点：接单 → 排产 → 发货 → 到货 → 安装 → 安装完成", "点开任一节点，可看计划日期、实际日期、负责班组、验收责任人与留痕", "安装完成并验收确认后，转入交付售后"], "subTitle": "阶段说明", "parent": null, "children": ["purchase-1", "purchase-2", "purchase-3", "purchase-4", "purchase-5", "purchase-6"], "note": "本页为演示示例数据，具体日期、班组与记录以真实项目确认及合同为准。"}, "purchase-1": {"key": "purchase-1", "title": "接单", "kicker": "采购下单 · 01 / 06", "status": "done", "plan": "2026-11-30", "actual": "2026-11-30", "team": "采购组 / 定制产品组 / 软装项目组", "owner": "项目负责人", "trace": "采购下单确认单（含定版清单）", "what": "确认定制柜与软装（家具、窗帘）的定版清单，正式接单并锁定交期。", "sub": ["定制柜：确认款式、板材、五金、尺寸", "软装：确认家具款式面料、窗帘材质与颜色", "输出定版清单，双方确认后接单"], "subTitle": "包含内容", "parent": "purchase", "children": [], "note": "本页为演示示例数据，具体日期、班组与记录以真实项目确认及合同为准。"}, "purchase-2": {"key": "purchase-2", "title": "排产", "kicker": "采购下单 · 02 / 06", "status": "done", "plan": "2026-12-01 ~ 2026-12-11", "actual": "2026-12-01 ~ 2026-12-11", "team": "定制厂家 / 软装供应商", "owner": "项目负责人", "trace": "排产计划表＋工厂生产进度记录", "what": "工厂按订单排产：定制柜生产、家具排产、窗帘加工，生产完成后安排发货。", "sub": ["定制柜：按定版清单排产", "软装：家具排产、窗帘加工", "生产完成，确认发货计划并通知项目组"], "subTitle": "包含内容", "parent": "purchase", "children": [], "note": "本页为演示示例数据，具体日期、班组与记录以真实项目确认及合同为准。"}, "purchase-3": {"key": "purchase-3", "title": "发货", "kicker": "采购下单 · 03 / 06", "status": "done", "plan": "2026-12-12", "actual": "2026-12-12", "team": "定制厂家 / 软装物流", "owner": "项目负责人", "trace": "发货单＋物流单号（可追踪）＋发货凭证", "what": "厂家发货，物流在途可跟踪；项目组同步发货单与预计到场时间。", "sub": ["确认发货数量、包装与配件清单", "记录物流单号，在途可追踪", "提前通知现场，安排到货接收"], "subTitle": "包含内容", "parent": "purchase", "children": [], "note": "本页为演示示例数据，具体日期、班组与记录以真实项目确认及合同为准。"}, "purchase-4": {"key": "purchase-4", "title": "到货", "kicker": "采购下单 · 04 / 06", "status": "done", "plan": "2026-12-15", "actual": "2026-12-15", "team": "采购组 / 项目组", "owner": "质检员", "trace": "到货验收单＋现场开箱照片＋物流签收记录", "what": "到货后核对板材、五金、数量、颜色与外观，确认无误后入库待装；有问题当场记录并反馈处理。", "sub": ["核对品名、数量、颜色、规格与定版清单", "检查外观、包装与配件，拍照留档", "验收通过后入库；异常项记录并安排补发/更换"], "subTitle": "包含内容", "parent": "purchase", "children": [], "note": "本页为演示示例数据，具体日期、班组与记录以真实项目确认及合同为准。"}, "purchase-5": {"key": "purchase-5", "title": "安装", "kicker": "采购下单 · 05 / 06", "status": "wait", "plan": "2027-01-06 ~ 2027-01-11", "actual": "—", "team": "安装班组 / 软装安装组", "owner": "项目负责人", "trace": "安装进场记录、安装过程照片、安装进度更新", "what": "硬装涂料与硬装安装完成后，安装班组按排期进场：定制柜安装（01-06 ~ 01-08）→ 家具、窗帘安装摆场（01-10 ~ 01-11）。", "sub": ["定制柜安装、收口与五金调试", "家具进场摆场、窗帘安装", "同步更新进度与现场照片，做好成品保护"], "subTitle": "包含内容", "parent": "purchase", "children": [], "note": "本页为演示示例数据，具体日期、班组与记录以真实项目确认及合同为准。"}, "purchase-6": {"key": "purchase-6", "title": "安装完成", "kicker": "采购下单 · 06 / 06", "status": "wait", "plan": "2027-01-12", "actual": "—", "team": "定制产品组 / 软装项目组 / 安装班组", "owner": "项目负责人 / 业主", "trace": "安装完成确认单＋现场照片＋业主确认记录", "what": "按定版清单逐项自检安装质量与摆场效果，确认安装完成，转入交付售后。", "sub": ["核对品类、数量、颜色与安装质量", "问题项整改复检", "项目负责人确认并向业主反馈，进入交付售后"], "subTitle": "包含内容", "parent": "purchase", "children": [], "note": "本页为演示示例数据，具体日期、班组与记录以真实项目确认及合同为准。"}, "build": {"key": "build", "title": "施工进度", "kicker": "阶段 02 · 施工进度", "status": "prog", "plan": "2026-11-29 → 2027-01-09", "actual": "已完成 3 / 7：开工准备、拆除、水电已完成；防水与闭水施工中", "team": "项目组 / 各施工班组", "owner": "项目负责人 / 质检员", "trace": "施工日志、工序交底记录、隐蔽工程验收记录、现场照片", "what": "从开工准备到硬装安装，按标准施工工序推进：开工准备 → 拆除 → 水电 → 防水与闭水 → 泥木吊顶 → 涂料 → 硬装安装。每道工序有计划、有班组、有验收人、有留痕。", "sub": ["按标准施工工序推进，保留正常施工顺序与关键验收", "每道工序明确负责班组与验收责任人", "点开任一环节可看计划、实际、状态与留痕"], "subTitle": "阶段说明", "parent": null, "children": ["build-1", "build-2", "build-3", "build-4", "build-5", "build-6", "build-7"], "note": "本页为演示示例数据，具体日期、班组与记录以真实项目确认及合同为准。"}, "build-1": {"key": "build-1", "title": "开工准备", "kicker": "施工进度 · 01 / 07", "status": "done", "plan": "2026-11-29 ~ 2026-12-03", "actual": "2026-11-29 ~ 2026-12-03", "team": "项目组 / 材料组", "owner": "项目负责人 / 质检员", "trace": "开工交底记录、材料进场验收单、现场成品保护照片", "what": "完成材料下单、材料进场验收与开工交底，明确施工顺序、材料进场及验收要求，做好现场成品保护。", "sub": ["材料下单与进场验收", "开工交底：施工顺序、工艺要求、验收标准", "现场成品保护与安全文明施工布置"], "subTitle": "包含内容", "parent": "build", "children": [], "note": "本页为演示示例数据，具体日期、班组与记录以真实项目确认及合同为准。"}, "build-2": {"key": "build-2", "title": "拆除", "kicker": "施工进度 · 02 / 07", "status": "done", "plan": "2026-12-04 ~ 2026-12-06", "actual": "2026-12-04 ~ 2026-12-06", "team": "拆除班组", "owner": "项目负责人", "trace": "拆除交底单、拆除前后对比照片、垃圾清运记录", "what": "按确认方案完成拆改与垃圾清运，为后续水电、泥木施工创造条件。", "sub": ["按确认图纸完成拆改", "保护保留部分与公共区域", "垃圾装袋清运，工完场清"], "subTitle": "包含内容", "parent": "build", "children": [], "note": "本页为演示示例数据，具体日期、班组与记录以真实项目确认及合同为准。"}, "build-3": {"key": "build-3", "title": "水电", "kicker": "施工进度 · 03 / 07", "status": "done", "plan": "2026-12-07 ~ 2026-12-13", "actual": "2026-12-07 ~ 2026-12-14", "team": "水电班组", "owner": "质检员", "trace": "水电隐蔽验收记录＋管线走向、打压/通水测试现场照片", "what": "按水电点位完成开槽、布管布线及点位安装，做好打压与通水测试，为隐蔽验收做准备（隐蔽验收详见「质量验收 · 隐蔽工程验收」）。", "sub": ["按点位图开槽、布管布线", "打压测试 / 通水测试合格", "管线走向拍照留档，提交隐蔽验收"], "subTitle": "包含内容", "parent": "build", "children": [], "note": "本页为演示示例数据，具体日期、班组与记录以真实项目确认及合同为准。"}, "build-4": {"key": "build-4", "title": "防水与闭水", "kicker": "施工进度 · 04 / 07", "status": "prog", "plan": "2026-12-15 ~ 2026-12-19", "actual": "2026-12-15 ~ 进行中", "team": "防水班组", "owner": "质检员 / 项目负责人", "trace": "防水施工记录、闭水试验记录表（蓄水时间/水位）＋现场照片", "what": "完成防水施工与闭水试验，组织防水验收，合格后进入泥瓦工序。", "sub": ["防水基层处理、涂刷与收口", "闭水试验：蓄水观察、楼下检查", "防水与闭水验收（详见「质量验收 · 防水与闭水验收」）"], "subTitle": "包含内容", "parent": "build", "children": [], "note": "本页为演示示例数据，具体日期、班组与记录以真实项目确认及合同为准。"}, "build-5": {"key": "build-5", "title": "泥木吊顶", "kicker": "施工进度 · 05 / 07", "status": "wait", "plan": "2026-12-20 ~ 2026-12-27", "actual": "—", "team": "泥瓦班组 / 木作班组", "owner": "质检员", "trace": "泥木施工记录、验收记录＋现场照片", "what": "完成墙地砖铺贴、找平、木作与吊顶施工，同步做好成品保护。", "sub": ["墙地砖铺贴、找平与勾缝", "木作与吊顶施工", "成品保护，提交泥木吊顶验收"], "subTitle": "包含内容", "parent": "build", "children": [], "note": "本页为演示示例数据，具体日期、班组与记录以真实项目确认及合同为准。"}, "build-6": {"key": "build-6", "title": "涂料", "kicker": "施工进度 · 06 / 07", "status": "wait", "plan": "2026-12-28 ~ 2027-01-05", "actual": "—", "team": "涂料班组", "owner": "质检员", "trace": "涂料施工记录、验收记录＋现场照片", "what": "完成基层处理、腻子与底漆面漆施工，控制平整度、垂直度与色差。", "sub": ["基层处理、防裂处理", "腻子、底漆、面漆施工", "检查平整度、垂直度与色差"], "subTitle": "包含内容", "parent": "build", "children": [], "note": "本页为演示示例数据，具体日期、班组与记录以真实项目确认及合同为准。"}, "build-7": {"key": "build-7", "title": "硬装安装", "kicker": "施工进度 · 07 / 07", "status": "wait", "plan": "2027-01-06 ~ 2027-01-09", "actual": "—", "team": "安装班组", "owner": "质检员", "trace": "安装记录、验收记录＋现场照片", "what": "完成门窗、地板、石材硬装安装及收口；定制柜与软装安装另在「采购下单 · 安装」跟踪。", "sub": ["门窗安装与收口", "地板、石材铺装与收口", "硬装安装自检，进入竣工验收"], "subTitle": "包含内容", "parent": "build", "children": [], "note": "本页为演示示例数据，具体日期、班组与记录以真实项目确认及合同为准。"}, "qc": {"key": "qc", "title": "质量验收", "kicker": "阶段 03 · 质量验收", "status": "prog", "plan": "2026-12-14 → 2027-01-12", "actual": "已完成 1 / 4：隐蔽工程验收已完成；防水与闭水验收闭水试验进行中", "team": "质检组 / 项目组 / 各施工班组", "owner": "质检员 / 项目负责人 / 业主", "trace": "隐蔽工程验收记录、闭水试验记录、泥木验收记录、竣工验收单、整改复验记录与现场照片", "what": "质量监控贯穿关键工序：隐蔽工程验收 → 防水与闭水验收 → 泥木吊顶验收 → 竣工验收；每项有验收标准、验收人、整改复验与留痕。", "sub": ["四项验收逐项留痕：隐蔽工程、防水与闭水、泥木吊顶、竣工验收", "验收不合格开问题清单，整改后复验", "验收记录归档，业主可查"], "subTitle": "阶段说明", "parent": null, "children": ["qc-1", "qc-2", "qc-3", "qc-4"], "note": "本页为演示示例数据，具体日期、班组与记录以真实项目确认及合同为准。"}, "qc-1": {"key": "qc-1", "title": "隐蔽工程验收", "kicker": "质量验收 · 01 / 04", "status": "done", "plan": "2026-12-14", "actual": "2026-12-14", "team": "质检组 / 水电班组", "owner": "质检员", "trace": "隐蔽验收记录表＋管线走向、打压测试照片（业主可查）", "what": "水电管线走向、点位、打压与通水测试验收，合格后进行封闭；验收记录与影像留档，业主可查。", "sub": ["管线走向、点位与确认图纸一致", "打压 / 通水测试合格", "验收记录签字＋现场影像留存，合格后封闭"], "subTitle": "验收要点", "parent": "qc", "children": [], "note": "本页为演示示例数据，具体日期、班组与记录以真实项目确认及合同为准。"}, "qc-2": {"key": "qc-2", "title": "防水与闭水验收", "kicker": "质量验收 · 02 / 04", "status": "prog", "plan": "2026-12-19", "actual": "闭水试验进行中（12-15 起）", "team": "质检组 / 防水班组", "owner": "质检员 / 项目负责人", "trace": "闭水试验记录表（蓄水时间/水位）＋现场影像", "what": "防水施工完成后进行闭水试验，按约定蓄水时间观察有无渗漏，并检查楼下及周边，合格后验收通过。", "sub": ["防水层检查：涂刷范围、厚度与收口", "闭水试验：蓄水观察、楼下与周边检查", "验收合格签字；不合格开整改单，整改后复验"], "subTitle": "验收要点", "parent": "qc", "children": [], "note": "本页为演示示例数据，具体日期、班组与记录以真实项目确认及合同为准。"}, "qc-3": {"key": "qc-3", "title": "泥木吊顶验收", "kicker": "质量验收 · 03 / 04", "status": "wait", "plan": "2026-12-27", "actual": "—", "team": "质检组 / 泥瓦班组 / 木作班组", "owner": "质检员", "trace": "泥木验收记录表、问题整改单、现场照片", "what": "墙地砖铺贴、找平、木作与吊顶施工完成后，按标准验收空鼓、平整度、接缝与吊顶龙骨等。", "sub": ["墙地砖空鼓、平整度、拼缝检查", "吊顶龙骨、石膏板接缝与防裂处理", "问题清单整改与复验"], "subTitle": "验收要点", "parent": "qc", "children": [], "note": "本页为演示示例数据，具体日期、班组与记录以真实项目确认及合同为准。"}, "qc-4": {"key": "qc-4", "title": "竣工验收", "kicker": "质量验收 · 04 / 04", "status": "wait", "plan": "2027-01-10 ~ 2027-01-12", "actual": "—", "team": "项目组 / 质检组", "owner": "项目负责人 / 业主", "trace": "中期验收记录、竣工验收单、问题整改清单、复验记录", "what": "组织中期验收与竣工验收，汇总问题清单并逐项整改复验，验收通过后进入交付售后。", "sub": ["中期验收、竣工验收", "问题清单整改与复验确认", "验收记录签字归档"], "subTitle": "验收要点", "parent": "qc", "children": [], "note": "本页为演示示例数据，具体日期、班组与记录以真实项目确认及合同为准。"}, "aftercare": {"key": "aftercare", "title": "交付售后", "kicker": "阶段 04 · 交付售后", "status": "wait", "plan": "2027-01-12 → 2027-01-15", "actual": "—", "team": "保洁班组 / 项目组 / 售后组", "owner": "项目负责人 / 客户", "trace": "开荒保洁验收单、业主验收签字单、交付资料与保修登记表", "what": "采购下单与硬装施工全部完成后统一收尾交付：开荒保洁（精开荒）→ 业主验收签字（整体竣工验收）→ 交付售后（保修登记，后续售后记录可查）。", "sub": ["开荒保洁（精开荒）", "业主验收签字（整体竣工验收）", "交付售后（保修登记；后续售后记录可查）"], "subTitle": "交付包含", "parent": null, "children": [], "note": "收尾时间以采购安装与硬装实际完成时间及合同约定为准；本页为演示数据。"}};
+  var ORDER = ["pre-1", "pre-2", "sign", "purchase", "purchase-1", "purchase-2", "purchase-3", "purchase-4", "purchase-5", "purchase-6", "build", "build-1", "build-2", "build-3", "build-4", "build-5", "build-6", "build-7", "qc", "qc-1", "qc-2", "qc-3", "qc-4", "aftercare"];
+  var STATUS = {done:"已完成", prog:"进行中", wait:"待开始"};
+  var BADGE = {done:"✓ 已完成", prog:"◉ 进行中", wait:"○ 待开始"};
+  var overlay = document.getElementById('overlay');
+  var sheet = document.getElementById('sheet');
+  var sheetBody = document.getElementById('sheetBody');
+  var sheetKicker = document.getElementById('sheetKicker');
+  var sheetTitle = document.getElementById('sheetTitle');
+  var navPrev = document.getElementById('navPrev');
+  var navNext = document.getElementById('navNext');
+  var lastFocus = null;
 
- function groupKeys(group){
-   return Object.keys(META).filter(k=>META[k].group===group)
-     .sort((a,b)=>META[a].idx-META[b].idx);
- }
- function setNavBtn(btn,target){
-   if(!target){btn.hidden=true;return;}
-   btn.hidden=false; btn.dataset.target=target;
-   btn.querySelector('b').textContent=META[target].title;
- }
- function openDetail(key,trigger){
-   const tpl=document.getElementById('tpl-'+key);
-   if(!tpl) return;
-   if(overlay.hidden) lastFocus=trigger||document.activeElement;
-   const meta=META[key]||{};
-   sheetKicker.textContent=meta.kicker||'';
-   sheetTitle.textContent=meta.title||'环节详情';
-   sheetBody.replaceChildren(tpl.content.cloneNode(true));
-   sheetFoot.hidden=true; navPrev.hidden=true; navNext.hidden=true;
-   if(meta.group){
-     const keys=groupKeys(meta.group);
-     const idx=keys.indexOf(key);
-     const prev=idx>0?keys[idx-1]:null;
-     const next=idx>=0&&idx<keys.length-1?keys[idx+1]:null;
-     if(prev||next){
-       setNavBtn(navPrev,prev); setNavBtn(navNext,next);
-       sheetFoot.hidden=false;
-     }
-     navPrev.disabled=!prev; navNext.disabled=!next;
-   }
-   sheetBody.scrollTop=0;
-   overlay.hidden=false;
-   window.requestAnimationFrame(function(){overlay.classList.add('open');});
-   document.body.classList.add('lock');
-   sheet.focus({preventScroll:true});
- }
- function closeDetail(){
-   if(overlay.hidden) return;
-   overlay.classList.remove('open');
-   overlay.hidden=true;
-   document.body.classList.remove('lock');
-   if(lastFocus&&document.contains(lastFocus)){ try{lastFocus.focus({preventScroll:true});}catch(e){} }
- }
- document.addEventListener('click',function(e){
-   const opener=e.target.closest('[data-open]');
-   if(opener){e.preventDefault(); openDetail(opener.dataset.open,opener); return;}
-   if(e.target.closest('[data-close]')||e.target===overlay){closeDetail(); return;}
-   const nav=e.target.closest('.navbtn');
-   if(nav&&!nav.disabled&&nav.dataset.target){openDetail(nav.dataset.target);}
- });
- closeBtn.addEventListener('click',closeDetail);
- document.addEventListener('keydown',function(e){
-   if(overlay.hidden) return;
-   if(e.key==='Escape'){e.preventDefault(); closeDetail(); return;}
-   if(e.key==='Tab'){
-     const f=[...sheet.querySelectorAll('button:not([hidden]):not([disabled]),[href],input,select,textarea,[tabindex]:not([tabindex="-1"])')].filter(el=>el.offsetParent!==null);
-     if(!f.length) return;
-     const first=f[0], last=f[f.length-1];
-     if(e.shiftKey&&(document.activeElement===first||document.activeElement===sheet)){e.preventDefault(); last.focus();}
-     else if(!e.shiftKey&&document.activeElement===last){e.preventDefault(); first.focus();}
-   }
- });
+  function esc(s){
+    return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  }
+  function each(list, fn){ for (var i = 0; i < list.length; i++) fn(list[i], i); }
+  function closestEl(el, attr){
+    while (el && el !== document) {
+      if (el.getAttribute && el.getAttribute(attr) !== null) return el;
+      el = el.parentNode;
+    }
+    return null;
+  }
+  function hasClass(el, cls){
+    return el && el.className && (' ' + el.className + ' ').indexOf(' ' + cls + ' ') > -1;
+  }
+  function closestClass(el, cls){
+    while (el && el !== document) {
+      if (hasClass(el, cls)) return el;
+      el = el.parentNode;
+    }
+    return null;
+  }
+  function badge(st){ return '<span class="badge ' + st + '">' + BADGE[st] + '</span>'; }
+
+  function detailHTML(d){
+    var h = '';
+    h += '<div class="dbody">';
+    h += '<div class="dstatusline">' + badge(d.status) + '<span class="dkick">' + esc(d.kicker) + '</span></div>';
+    h += '<p class="dlead">' + esc(d.what) + '</p>';
+    h += '<div class="dsec">关键信息</div>';
+    h += '<div class="fields">';
+    h += '<div class="field"><span>计划日期</span><b>' + esc(d.plan) + '</b></div>';
+    h += '<div class="field"><span>实际日期</span><b>' + esc(d.actual) + '</b></div>';
+    h += '<div class="field"><span>负责班组</span><b>' + esc(d.team) + '</b></div>';
+    h += '<div class="field"><span>验收责任人</span><b>' + esc(d.owner) + '</b></div>';
+    h += '<div class="field wide"><span>状态</span><b>' + esc(STATUS[d.status] || '') + '</b></div>';
+    h += '<div class="field wide"><span>留痕</span><b>' + esc(d.trace) + '</b></div>';
+    h += '</div>';
+    if (d.sub && d.sub.length) {
+      h += '<div class="dsec">' + esc(d.subTitle || '包含内容') + '</div><ul class="dlist">';
+      each(d.sub, function(x){ h += '<li>' + esc(x) + '</li>'; });
+      h += '</ul>';
+    }
+    if (d.children && d.children.length) {
+      h += '<div class="dsec">点开具体环节</div><div class="drows">';
+      each(d.children, function(k, i){
+        var c = DATA[k]; if (!c) return;
+        h += '<button type="button" class="drow" data-open="' + k + '">'
+          + '<span class="drow-no ' + c.status + '">' + (i + 1) + '</span>'
+          + '<span class="drow-main"><b>' + esc(c.title) + '</b><small>计划 ' + esc(c.plan) + ' · 实际 ' + esc(c.actual) + '</small></span>'
+          + badge(c.status) + '<span class="drow-chev">›</span></button>';
+      });
+      h += '</div>';
+    }
+    if (d.parent && DATA[d.parent]) {
+      h += '<div class="dhint">所属阶段：<button type="button" class="linkbtn" data-open="' + d.parent + '">' + esc(DATA[d.parent].title) + ' ›</button></div>';
+    }
+    if (d.note) h += '<div class="dnote">' + esc(d.note) + '</div>';
+    h += '</div>';
+    return h;
+  }
+
+  function setNav(btn, target){
+    if (!target) { btn.hidden = true; btn.disabled = true; btn.removeAttribute('data-target'); return; }
+    btn.hidden = false; btn.disabled = false;
+    btn.setAttribute('data-target', target);
+    var b = btn.getElementsByTagName('b')[0];
+    if (b) b.textContent = DATA[target].title;
+  }
+
+  function openDetail(key, trigger){
+    var d = DATA[key];
+    if (!d) return;
+    if (overlay.hidden || !hasClass(overlay, 'open')) {
+      lastFocus = trigger || document.activeElement;
+    }
+    sheetKicker.textContent = d.kicker || '';
+    sheetTitle.textContent = d.title || '';
+    sheetBody.innerHTML = detailHTML(d);
+    sheetBody.scrollTop = 0;
+    var idx = -1;
+    each(ORDER, function(k, i){ if (k === key) idx = i; });
+    setNav(navPrev, idx > 0 ? ORDER[idx - 1] : null);
+    setNav(navNext, idx >= 0 && idx < ORDER.length - 1 ? ORDER[idx + 1] : null);
+    overlay.hidden = false;
+    overlay.className = 'overlay open';
+    overlay.setAttribute('aria-hidden', 'false');
+    if (!hasClass(document.body, 'lock')) document.body.className = (document.body.className ? document.body.className + ' ' : '') + 'lock';
+    window.setTimeout(function(){ try { sheet.focus(); } catch(e){} }, 30);
+  }
+
+  function closeDetail(){
+    if (overlay.hidden && !hasClass(overlay, 'open')) return;
+    overlay.className = 'overlay';
+    overlay.hidden = true;
+    overlay.setAttribute('aria-hidden', 'true');
+    document.body.className = document.body.className.replace(/(^|\s)lock(\s|$)/g, ' ').replace(/^\s+|\s+$/g, '');
+    if (lastFocus && lastFocus.focus) { try { lastFocus.focus(); } catch(e){} }
+  }
+
+  function onClick(e){
+    var t = e.target || e.srcElement;
+    if (t && t.nodeType !== 1) t = t.parentNode;
+    var opener = closestEl(t, 'data-open');
+    if (opener) {
+      if (e.preventDefault) e.preventDefault();
+      openDetail(opener.getAttribute('data-open'), opener);
+      return;
+    }
+    if (closestEl(t, 'data-close') || t === overlay) {
+      if (e.preventDefault) e.preventDefault();
+      closeDetail();
+      return;
+    }
+    var nav = closestClass(t, 'navbtn');
+    if (nav && !nav.disabled) {
+      var target = nav.getAttribute('data-target');
+      if (target) {
+        if (e.preventDefault) e.preventDefault();
+        openDetail(target, nav);
+      }
+    }
+  }
+
+  if (document.addEventListener) {
+    document.addEventListener('click', onClick, false);
+  } else if (document.attachEvent) {
+    document.attachEvent('onclick', function(){ onClick(window.event); });
+  }
+  if (document.addEventListener) {
+    document.addEventListener('keydown', function(e){
+      if (overlay.hidden || !hasClass(overlay, 'open')) return;
+      var k = e.key || e.keyCode;
+      if (k === 'Escape' || k === 'Esc' || k === 27) { if (e.preventDefault) e.preventDefault(); closeDetail(); }
+    }, false);
+  }
 })();
-</script>
-</body>
-</html>
+</script></body></html>
