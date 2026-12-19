@@ -153,6 +153,9 @@ footer p{font-size:11.5px;line-height:1.75;max-width:700px;color:#b7ac97;margin-
 .dimg img{display:block;width:100%;height:auto;max-height:270px;object-fit:cover}
 .dflowhint{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:11.5px;color:var(--muted);background:#f5f0e7;border-radius:10px;padding:9px 12px}
 .dflowhint b{color:var(--ink);font-weight:600}
+.dmerge{background:#f7f1e5;border:1px solid #eadcc5;flex-direction:column;align-items:flex-start;gap:4px}
+.dmerge span{color:var(--gold);font-weight:600;letter-spacing:.8px}
+.dmerge b{font-size:12.5px;line-height:1.65;font-weight:600}
 @media(min-width:1080px){
  .phases{grid-template-columns:repeat(4,1fr);gap:12px}
  .phase-head{padding:14px 13px 10px}
@@ -242,8 +245,8 @@ footer p{font-size:11.5px;line-height:1.75;max-width:700px;color:#b7ac97;margin-
     <dl>
      <div><dt>当前阶段</dt><dd>三线并行推进</dd></div>
      <div><dt>演示基准日</dt><dd>2026-12-18</dd></div>
-     <div><dt>计划工期</dt><dd>12-01 → 01-03</dd></div>
-     <div><dt>当前里程碑</dt><dd>美缝施工中，计划 12-21 完成</dd></div>
+     <div><dt>计划工期</dt><dd>11-29 → 01-15</dd></div>
+     <div><dt>当前里程碑</dt><dd>防水与闭水施工中，计划 12-19 完成</dd></div>
     </dl>
    </div>
   </div>
@@ -254,8 +257,8 @@ footer p{font-size:11.5px;line-height:1.75;max-width:700px;color:#b7ac97;margin-
  <div class="sec-head">
   <div class="sec-no">PROCESS OVERVIEW · 全流程总览</div>
   <h2 id="overviewTitle">一张图看全流程，三线子环节点开就能看</h2>
-  <div class="sec-sub">签约后不是只有硬装：硬装、定制产品、软装三条业务线各有子环节，每个子环节都能点开看具体进展、负责团队与验收记录。</div>
-  <div class="scope-bar"><b>本页套餐范围</b>硬装（封窗、通铺、美缝）＋ 定制产品（柜体）＋ 软装（家具、窗帘）</div>
+  <div class="sec-sub">签约后按硬装、定制产品、软装三条业务线并进：硬装按标准施工工序归并成 8 个节点，保留正常施工顺序与关键验收；每条线的子环节都能点开看具体进展、负责团队与验收记录。</div>
+  <div class="scope-bar"><b>本页演示范围</b>硬装施工（按标准工序归并为 8 个节点）＋ 定制产品（柜体）＋ 软装（家具、窗帘）</div>
  </div>
  <div class="flow-panel">
   <div class="group-label"><span class="gl-no">A</span>签约前<em>只做两步确认，把需求和费用确认清楚</em><span class="gl-line"></span></div>
@@ -278,14 +281,14 @@ footer p{font-size:11.5px;line-height:1.75;max-width:700px;color:#b7ac97;margin-
   <div class="group-label"><span class="gl-no">B</span>签约后<em>硬装 · 定制产品 · 软装三线并进，统一收尾交付</em><span class="gl-line"></span></div>
   <div class="phases"><article class="phase cur line-hard">
  <button type="button" class="phase-head" data-open="hard">
-  <div class="ph-top"><span class="pnum line">线 01</span><span class="badge prog">◉ 进行中</span></div>
+  <div class="ph-top"><span class="pnum line">线 01</span><span class="badge prog">◉ 进行中 3 / 8</span></div>
   <h3>硬装施工</h3>
-  <div class="lscope">封窗 · 地面通铺 · 美缝</div>
-  <p class="ph-sub">131 套餐所含硬装施工范围，按现场施工顺序拆成 7 个子环节。</p>
-  <div class="ph-stat"><b>已完成 5 / 7 · 当前：美缝施工</b><span>下一步：硬装验收（计划 12-22）</span></div>
-  <span class="ph-view">查看本线全部 7 个子环节 <span>›</span></span>
+  <div class="lscope">从开工准备到竣工验收的全工序</div>
+  <p class="ph-sub">按硬装标准工序归并成 8 个施工节点，保留正常施工顺序与关键验收，覆盖开工准备、拆除、水电、防水、泥木、涂料、安装到竣工验收。</p>
+  <div class="ph-stat"><b>已完成 3 / 8 · 当前：防水与闭水</b><span>下一步：泥木工程（计划 12-20 开始）</span></div>
+  <span class="ph-view">查看本线全部 8 个子环节 <span>›</span></span>
  </button>
- <div class="chips" aria-label="硬装施工子环节，点击查看详情"><button type="button" class="chip done" data-open="hard-1"><i></i>开工保护</button><button type="button" class="chip done" data-open="hard-2"><i></i>封窗复尺</button><button type="button" class="chip done" data-open="hard-3"><i></i>封窗到货</button><button type="button" class="chip done" data-open="hard-4"><i></i>封窗安装</button><button type="button" class="chip done" data-open="hard-5"><i></i>地面通铺</button><button type="button" class="chip prog" data-open="hard-6"><i></i>美缝施工</button><button type="button" class="chip wait" data-open="hard-7"><i></i>硬装验收</button></div>
+ <div class="chips" aria-label="硬装施工子环节，点击查看详情"><button type="button" class="chip done" data-open="hard-1"><i></i>开工准备</button><button type="button" class="chip done" data-open="hard-2"><i></i>拆除</button><button type="button" class="chip done" data-open="hard-3"><i></i>水电</button><button type="button" class="chip prog" data-open="hard-4"><i></i>防水与闭水</button><button type="button" class="chip wait" data-open="hard-5"><i></i>泥木吊顶</button><button type="button" class="chip wait" data-open="hard-6"><i></i>涂料</button><button type="button" class="chip wait" data-open="hard-7"><i></i>硬装安装</button><button type="button" class="chip wait" data-open="hard-8"><i></i>竣工验收</button></div>
 </article>
 <article class="phase line-custom">
  <button type="button" class="phase-head" data-open="custom">
@@ -293,7 +296,7 @@ footer p{font-size:11.5px;line-height:1.75;max-width:700px;color:#b7ac97;margin-
   <h3>定制产品</h3>
   <div class="lscope">柜体（款式／板材／五金／尺寸）</div>
   <p class="ph-sub">从选型定版到排产、到货、安装，拆成 7 个子环节全程可查。</p>
-  <div class="ph-stat"><b>已完成 5 / 7 · 当前：定制产品待安装</b><span>下一步：柜体安装（计划 12-28）</span></div>
+  <div class="ph-stat"><b>已完成 5 / 7 · 当前：定制产品待安装</b><span>下一步：柜体安装（计划 01-06 开始）</span></div>
   <span class="ph-view">查看本线全部 7 个子环节 <span>›</span></span>
  </button>
  <div class="chips" aria-label="定制产品子环节，点击查看详情"><button type="button" class="chip done" data-open="custom-1"><i></i>选型定版</button><button type="button" class="chip done" data-open="custom-2"><i></i>下单拆单</button><button type="button" class="chip done" data-open="custom-3"><i></i>排产</button><button type="button" class="chip done" data-open="custom-4"><i></i>发货</button><button type="button" class="chip done" data-open="custom-5"><i></i>到货验收</button><button type="button" class="chip wait" data-open="custom-6"><i></i>柜体安装</button><button type="button" class="chip wait" data-open="custom-7"><i></i>柜体验收</button></div>
@@ -304,7 +307,7 @@ footer p{font-size:11.5px;line-height:1.75;max-width:700px;color:#b7ac97;margin-
   <h3>软装</h3>
   <div class="lscope">家具 · 窗帘</div>
   <p class="ph-sub">从选品定版到生产备货、到场、安装摆场，拆成 7 个子环节全程可查。</p>
-  <div class="ph-stat"><b>已完成 2 / 7 · 当前：生产与备货中</b><span>下一步：发货与到场（计划 12-23）</span></div>
+  <div class="ph-stat"><b>已完成 2 / 7 · 当前：生产与备货中</b><span>下一步：发货与到场（计划 01-07）</span></div>
   <span class="ph-view">查看本线全部 7 个子环节 <span>›</span></span>
  </button>
  <div class="chips" aria-label="软装子环节，点击查看详情"><button type="button" class="chip done" data-open="soft-1"><i></i>选品定版</button><button type="button" class="chip done" data-open="soft-2"><i></i>软装下单</button><button type="button" class="chip prog" data-open="soft-3"><i></i>生产备货</button><button type="button" class="chip wait" data-open="soft-4"><i></i>发货到场</button><button type="button" class="chip wait" data-open="soft-5"><i></i>到货验收</button><button type="button" class="chip wait" data-open="soft-6"><i></i>安装摆场</button><button type="button" class="chip wait" data-open="soft-7"><i></i>软装验收</button></div>
@@ -313,12 +316,12 @@ footer p{font-size:11.5px;line-height:1.75;max-width:700px;color:#b7ac97;margin-
  <button type="button" class="phase-head" data-open="delivery">
   <div class="ph-top"><span class="pnum line">线 04</span><span class="badge wait">○ 待开始</span></div>
   <h3>收尾交付</h3>
-  <div class="lscope">精开荒 · 整体竣工验收 · 交付售后</div>
-  <p class="ph-sub">三条业务线安装完成后统一收尾：精开荒、整体竣工验收、交付售后。</p>
-  <div class="ph-stat"><b>当前：待开始 · 等待三条线安装完成</b><span>计划：2026-12-31 精开荒 → 2027-01-03 交付</span></div>
+  <div class="lscope">开荒保洁 · 业主验收签字 · 交付售后</div>
+  <p class="ph-sub">三条业务线安装完成后统一收尾：开荒保洁（精开荒）、业主验收签字、交付售后与保修登记。</p>
+  <div class="ph-stat"><b>当前：待开始 · 等待三条线安装完成</b><span>计划：01-12 开荒保洁 → 01-15 交付</span></div>
   <span class="ph-view">查看本线全部 3 个子环节 <span>›</span></span>
  </button>
- <div class="chips" aria-label="收尾交付子环节，点击查看详情"><button type="button" class="chip wait" data-open="delivery-1"><i></i>精开荒</button><button type="button" class="chip wait" data-open="delivery-2"><i></i>整体竣工验收</button><button type="button" class="chip wait" data-open="delivery-3"><i></i>交付售后</button></div>
+ <div class="chips" aria-label="收尾交付子环节，点击查看详情"><button type="button" class="chip wait" data-open="delivery-1"><i></i>开荒保洁</button><button type="button" class="chip wait" data-open="delivery-2"><i></i>业主验收签字</button><button type="button" class="chip wait" data-open="delivery-3"><i></i>交付售后</button></div>
 </article></div>
  </div>
 </section>
@@ -326,7 +329,7 @@ footer p{font-size:11.5px;line-height:1.75;max-width:700px;color:#b7ac97;margin-
 <footer>
  <div class="wrap">
   <div><b>家宏装饰 · 透明交付</b><p>本页面为业务流程演示，所有项目名称、日期、人员、进度与验收记录均为示例数据，不代表任何真实客户项目。具体交付范围以合同及套餐配置清单为准。</p></div>
-  <div class="fine">演示版 V3.0 · 2026-12-19<br>家宏装饰 · 全过程可查</div>
+  <div class="fine">演示版 V3.1 · 2026-12-19<br>家宏装饰 · 全过程可查</div>
  </div>
 </footer>
 
@@ -353,137 +356,162 @@ footer p{font-size:11.5px;line-height:1.75;max-width:700px;color:#b7ac97;margin-
  </div></template>
 <template id="tpl-hard"><div class="dbody">
  <div class="dfields dfields-3">
- <div><span>计划周期</span><b>2026-12-01 → 2026-12-22</b></div>
- <div><span>已完成</span><b>5 / 7</b></div>
- <div><span>当前状态</span><b>美缝施工</b></div>
+ <div><span>计划周期</span><b>2026-11-29 → 2027-01-12</b></div>
+ <div><span>已完成</span><b>3 / 8</b></div>
+ <div><span>当前状态</span><b>防水与闭水</b></div>
 </div>
-<div class="dbar"><i style="width:71%"></i></div>
- <p class="dlead">131 套餐所含硬装施工范围，按现场施工顺序拆成 7 个子环节。点开任一子环节，可看计划与实际日期、负责团队和验收人。</p>
+<div class="dbar"><i style="width:38%"></i></div>
+ <p class="dlead">按硬装标准工序归并成 8 个施工节点，保留正常施工顺序与关键验收，覆盖开工准备、拆除、水电、防水、泥木、涂料、安装到竣工验收。点开任一子环节，可看计划与实际日期、负责团队和验收人。</p>
  <div class="drows"><button type="button" class="drow" data-open="hard-1">
  <span class="drow-no done">✓</span>
- <span class="drow-main"><b>开工保护与交底</b><small>计划 12-01 · 实际 12-01</small></span>
+ <span class="drow-main"><b>开工准备（材料下单·到货验收·进场交底）</b><small>计划 11-29 ~ 12-03 · 实际 11-29 ~ 12-03</small></span>
  <span class="badge done">已完成</span><span class="drow-chev">›</span>
  </button><button type="button" class="drow" data-open="hard-2">
  <span class="drow-no done">✓</span>
- <span class="drow-main"><b>封窗复尺与下单</b><small>计划 12-01 ~ 12-02 · 实际 12-01 ~ 12-02</small></span>
+ <span class="drow-main"><b>拆除工程</b><small>计划 12-04 ~ 12-06 · 实际 12-04 ~ 12-06</small></span>
  <span class="badge done">已完成</span><span class="drow-chev">›</span>
  </button><button type="button" class="drow" data-open="hard-3">
  <span class="drow-no done">✓</span>
- <span class="drow-main"><b>封窗生产与到货</b><small>计划 12-03 ~ 12-09 · 实际 12-03 ~ 12-10</small></span>
+ <span class="drow-main"><b>水电工程</b><small>计划 12-07 ~ 12-13 · 实际 12-07 ~ 12-14</small></span>
  <span class="badge done">已完成</span><span class="drow-chev">›</span>
  </button><button type="button" class="drow" data-open="hard-4">
- <span class="drow-no done">✓</span>
- <span class="drow-main"><b>封窗安装</b><small>计划 12-10 ~ 12-11 · 实际 12-10 ~ 12-11</small></span>
- <span class="badge done">已完成</span><span class="drow-chev">›</span>
- </button><button type="button" class="drow" data-open="hard-5">
- <span class="drow-no done">✓</span>
- <span class="drow-main"><b>地面通铺</b><small>计划 12-12 ~ 12-17 · 实际 12-12 ~ 12-17</small></span>
- <span class="badge done">已完成</span><span class="drow-chev">›</span>
- </button><button type="button" class="drow" data-open="hard-6">
- <span class="drow-no prog">6</span>
- <span class="drow-main"><b>美缝施工</b><small>计划 12-18 ~ 12-21 · 实际 12-18 ~ 进行中</small></span>
+ <span class="drow-no prog">4</span>
+ <span class="drow-main"><b>防水工程（含闭水试验、隐蔽验收）</b><small>计划 12-15 ~ 12-19 · 实际 12-15 ~ 进行中</small></span>
  <span class="badge prog">进行中</span><span class="drow-chev">›</span>
+ </button><button type="button" class="drow" data-open="hard-5">
+ <span class="drow-no wait">5</span>
+ <span class="drow-main"><b>泥木工程（泥瓦工程、木作吊顶）</b><small>计划 12-20 ~ 12-27 · 实际 —</small></span>
+ <span class="badge wait">待开始</span><span class="drow-chev">›</span>
+ </button><button type="button" class="drow" data-open="hard-6">
+ <span class="drow-no wait">6</span>
+ <span class="drow-main"><b>涂料工程</b><small>计划 12-28 ~ 01-05 · 实际 —</small></span>
+ <span class="badge wait">待开始</span><span class="drow-chev">›</span>
  </button><button type="button" class="drow" data-open="hard-7">
  <span class="drow-no wait">7</span>
- <span class="drow-main"><b>硬装验收</b><small>计划 12-22 · 实际 —</small></span>
+ <span class="drow-main"><b>安装工程（门窗、地板、石材，不含定制柜）</b><small>计划 01-06 ~ 01-09 · 实际 —</small></span>
+ <span class="badge wait">待开始</span><span class="drow-chev">›</span>
+ </button><button type="button" class="drow" data-open="hard-8">
+ <span class="drow-no wait">8</span>
+ <span class="drow-main"><b>竣工验收（中期验收、竣工验收）</b><small>计划 01-10 ~ 01-12 · 实际 —</small></span>
  <span class="badge wait">待开始</span><span class="drow-chev">›</span>
  </button></div>
- <div class="dnote">示例说明：日期为演示排期；施工顺序与工期以确认的施工方案、现场条件及合同约定为准。</div>
+ <div class="dnote">示例说明：日期为演示排期；施工顺序与工期以确认的施工方案、现场条件及合同约定为准。硬装按标准工序归并为 8 个节点，不含定制柜安装（定制产品线单独跟踪）。</div>
  </div></template>
 <template id="tpl-hard-1"><div class="dbody">
- <div class="dtop"><span class="badge done">✓ 已完成</span><span class="dtop-date">封窗 · 地面通铺 · 美缝</span></div>
+ <div class="dtop"><span class="badge done">✓ 已完成</span><span class="dtop-date">从开工准备到竣工验收的全工序</span></div>
  <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">开工前做好成品保护与现场交底，明确施工顺序、材料进场和验收要求。</p>
+ <p class="dtext">完成材料下单、材料到货验收与进场交底，明确施工顺序、材料进场及验收要求。</p>
+ <div class="dflowhint dmerge"><span>包含子环节</span><b>材料下单 · 材料到货验收 · 进场交底（开工）</b></div>
  <div class="dfields">
-  <div><span>计划日期</span><b>12-01</b></div>
-  <div><span>实际日期</span><b>12-01</b></div>
-  <div><span>负责班组</span><b>项目准备组</b></div>
-  <div><span>验收责任人</span><b>项目负责人</b></div>
+  <div><span>计划日期</span><b>11-29 ~ 12-03</b></div>
+  <div><span>实际日期</span><b>11-29 ~ 12-03</b></div>
+  <div><span>负责班组</span><b>项目组 / 材料组</b></div>
+  <div><span>验收责任人</span><b>项目负责人 / 质检员</b></div>
  </div>
- <div class="dflowhint"><span>所属业务线</span><b>硬装施工</b><span>封窗 · 地面通铺 · 美缝</span></div>
- <div class="dnote">示例说明：日期为演示排期；施工顺序与工期以确认的施工方案、现场条件及合同约定为准。</div>
+ <div class="dflowhint"><span>所属业务线</span><b>硬装施工</b><span>从开工准备到竣工验收的全工序</span></div>
+ <div class="dnote">示例说明：日期为演示排期；施工顺序与工期以确认的施工方案、现场条件及合同约定为准。硬装按标准工序归并为 8 个节点，不含定制柜安装（定制产品线单独跟踪）。</div>
  </div></template>
 <template id="tpl-hard-2"><div class="dbody">
- <div class="dtop"><span class="badge done">✓ 已完成</span><span class="dtop-date">封窗 · 地面通铺 · 美缝</span></div>
+ <div class="dtop"><span class="badge done">✓ 已完成</span><span class="dtop-date">从开工准备到竣工验收的全工序</span></div>
  <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">现场复尺确认窗型尺寸、开启方式和安装条件，向厂家下单。</p>
+ <p class="dtext">按确认方案完成拆改与垃圾清运，为后续水电、泥木施工创造条件。</p>
+ <div class="dflowhint dmerge"><span>包含子环节</span><b>拆除工程</b></div>
  <div class="dfields">
-  <div><span>计划日期</span><b>12-01 ~ 12-02</b></div>
-  <div><span>实际日期</span><b>12-01 ~ 12-02</b></div>
-  <div><span>负责班组</span><b>硬装项目组</b></div>
+  <div><span>计划日期</span><b>12-04 ~ 12-06</b></div>
+  <div><span>实际日期</span><b>12-04 ~ 12-06</b></div>
+  <div><span>负责班组</span><b>拆除班组</b></div>
   <div><span>验收责任人</span><b>项目负责人</b></div>
  </div>
- <div class="dflowhint"><span>所属业务线</span><b>硬装施工</b><span>封窗 · 地面通铺 · 美缝</span></div>
- <div class="dnote">示例说明：日期为演示排期；施工顺序与工期以确认的施工方案、现场条件及合同约定为准。</div>
+ <div class="dflowhint"><span>所属业务线</span><b>硬装施工</b><span>从开工准备到竣工验收的全工序</span></div>
+ <div class="dnote">示例说明：日期为演示排期；施工顺序与工期以确认的施工方案、现场条件及合同约定为准。硬装按标准工序归并为 8 个节点，不含定制柜安装（定制产品线单独跟踪）。</div>
  </div></template>
 <template id="tpl-hard-3"><div class="dbody">
- <div class="dtop"><span class="badge done">✓ 已完成</span><span class="dtop-date">封窗 · 地面通铺 · 美缝</span></div>
+ <div class="dtop"><span class="badge done">✓ 已完成</span><span class="dtop-date">从开工准备到竣工验收的全工序</span></div>
  <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">门窗厂家按订单生产，生产完成后送货到场。</p>
+ <p class="dtext">按水电点位完成开槽、布管布线及点位安装，为隐蔽验收做准备。</p>
+ <div class="dflowhint dmerge"><span>包含子环节</span><b>水电工程</b></div>
  <div class="dfields">
-  <div><span>计划日期</span><b>12-03 ~ 12-09</b></div>
-  <div><span>实际日期</span><b>12-03 ~ 12-10</b></div>
-  <div><span>负责班组</span><b>门窗厂家</b></div>
-  <div><span>验收责任人</span><b>项目负责人</b></div>
+  <div><span>计划日期</span><b>12-07 ~ 12-13</b></div>
+  <div><span>实际日期</span><b>12-07 ~ 12-14</b></div>
+  <div><span>负责班组</span><b>水电班组</b></div>
+  <div><span>验收责任人</span><b>质检员</b></div>
  </div>
- <div class="dflowhint"><span>所属业务线</span><b>硬装施工</b><span>封窗 · 地面通铺 · 美缝</span></div>
- <div class="dnote">示例说明：日期为演示排期；施工顺序与工期以确认的施工方案、现场条件及合同约定为准。</div>
+ <div class="dflowhint"><span>所属业务线</span><b>硬装施工</b><span>从开工准备到竣工验收的全工序</span></div>
+ <div class="dnote">示例说明：日期为演示排期；施工顺序与工期以确认的施工方案、现场条件及合同约定为准。硬装按标准工序归并为 8 个节点，不含定制柜安装（定制产品线单独跟踪）。</div>
  </div></template>
 <template id="tpl-hard-4"><div class="dbody">
- <div class="dtop"><span class="badge done">✓ 已完成</span><span class="dtop-date">封窗 · 地面通铺 · 美缝</span></div>
+ <div class="dtop"><span class="badge prog">◉ 进行中</span><span class="dtop-date">从开工准备到竣工验收的全工序</span></div>
  <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">门窗班组上门安装，安装完成后进行封窗专项检查。</p>
+ <p class="dtext">完成防水施工与闭水试验，组织水电、防水隐蔽验收，合格后进入泥瓦工序。</p>
+ <div class="dflowhint dmerge"><span>包含子环节</span><b>防水工程（含闭水试验） · 隐蔽验收（水电、防水）</b></div>
  <div class="dfields">
-  <div><span>计划日期</span><b>12-10 ~ 12-11</b></div>
-  <div><span>实际日期</span><b>12-10 ~ 12-11</b></div>
-  <div><span>负责班组</span><b>门窗班组</b></div>
-  <div><span>验收责任人</span><b>质检员</b></div>
+  <div><span>计划日期</span><b>12-15 ~ 12-19</b></div>
+  <div><span>实际日期</span><b>12-15 ~ 进行中</b></div>
+  <div><span>负责班组</span><b>防水班组</b></div>
+  <div><span>验收责任人</span><b>质检员 / 项目负责人</b></div>
  </div>
- <div class="dflowhint"><span>所属业务线</span><b>硬装施工</b><span>封窗 · 地面通铺 · 美缝</span></div>
- <div class="dnote">示例说明：日期为演示排期；施工顺序与工期以确认的施工方案、现场条件及合同约定为准。</div>
+ <div class="dflowhint"><span>所属业务线</span><b>硬装施工</b><span>从开工准备到竣工验收的全工序</span></div>
+ <div class="dnote">示例说明：日期为演示排期；施工顺序与工期以确认的施工方案、现场条件及合同约定为准。硬装按标准工序归并为 8 个节点，不含定制柜安装（定制产品线单独跟踪）。</div>
  </div></template>
 <template id="tpl-hard-5"><div class="dbody">
- <div class="dtop"><span class="badge done">✓ 已完成</span><span class="dtop-date">封窗 · 地面通铺 · 美缝</span></div>
+ <div class="dtop"><span class="badge wait">○ 待开始</span><span class="dtop-date">从开工准备到竣工验收的全工序</span></div>
  <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">按排版方案完成地面铺贴，检查平整度、接缝与空鼓。</p>
+ <p class="dtext">完成墙地砖铺贴、找平、木作与吊顶施工，同步做好成品保护。</p>
+ <div class="dflowhint dmerge"><span>包含子环节</span><b>泥瓦工程 · 木作吊顶</b></div>
  <div class="dfields">
-  <div><span>计划日期</span><b>12-12 ~ 12-17</b></div>
-  <div><span>实际日期</span><b>12-12 ~ 12-17</b></div>
-  <div><span>负责班组</span><b>泥瓦班组</b></div>
+  <div><span>计划日期</span><b>12-20 ~ 12-27</b></div>
+  <div><span>实际日期</span><b>—</b></div>
+  <div><span>负责班组</span><b>泥瓦班组 / 木作班组</b></div>
   <div><span>验收责任人</span><b>质检员</b></div>
  </div>
- <div class="dflowhint"><span>所属业务线</span><b>硬装施工</b><span>封窗 · 地面通铺 · 美缝</span></div>
- <div class="dnote">示例说明：日期为演示排期；施工顺序与工期以确认的施工方案、现场条件及合同约定为准。</div>
+ <div class="dflowhint"><span>所属业务线</span><b>硬装施工</b><span>从开工准备到竣工验收的全工序</span></div>
+ <div class="dnote">示例说明：日期为演示排期；施工顺序与工期以确认的施工方案、现场条件及合同约定为准。硬装按标准工序归并为 8 个节点，不含定制柜安装（定制产品线单独跟踪）。</div>
  </div></template>
 <template id="tpl-hard-6"><div class="dbody">
- <div class="dtop"><span class="badge prog">◉ 进行中</span><span class="dtop-date">封窗 · 地面通铺 · 美缝</span></div>
+ <div class="dtop"><span class="badge wait">○ 待开始</span><span class="dtop-date">从开工准备到竣工验收的全工序</span></div>
  <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">对铺贴缝隙进行清缝、配色、施工与清理，完成后进入硬装验收。</p>
+ <p class="dtext">完成基层处理、腻子与底漆面漆施工，控制平整度、垂直度与色差。</p>
+ <div class="dflowhint dmerge"><span>包含子环节</span><b>涂料工程</b></div>
  <div class="dfields">
-  <div><span>计划日期</span><b>12-18 ~ 12-21</b></div>
-  <div><span>实际日期</span><b>12-18 ~ 进行中</b></div>
-  <div><span>负责班组</span><b>美缝班组</b></div>
+  <div><span>计划日期</span><b>12-28 ~ 01-05</b></div>
+  <div><span>实际日期</span><b>—</b></div>
+  <div><span>负责班组</span><b>涂料班组</b></div>
   <div><span>验收责任人</span><b>质检员</b></div>
  </div>
- <div class="dflowhint"><span>所属业务线</span><b>硬装施工</b><span>封窗 · 地面通铺 · 美缝</span></div>
- <div class="dnote">示例说明：日期为演示排期；施工顺序与工期以确认的施工方案、现场条件及合同约定为准。</div>
+ <div class="dflowhint"><span>所属业务线</span><b>硬装施工</b><span>从开工准备到竣工验收的全工序</span></div>
+ <div class="dnote">示例说明：日期为演示排期；施工顺序与工期以确认的施工方案、现场条件及合同约定为准。硬装按标准工序归并为 8 个节点，不含定制柜安装（定制产品线单独跟踪）。</div>
  </div></template>
 <template id="tpl-hard-7"><div class="dbody">
- <div class="dtop"><span class="badge wait">○ 待开始</span><span class="dtop-date">封窗 · 地面通铺 · 美缝</span></div>
+ <div class="dtop"><span class="badge wait">○ 待开始</span><span class="dtop-date">从开工准备到竣工验收的全工序</span></div>
  <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">汇总封窗、通铺、美缝的检查结果，确认合格后进入收尾交付。</p>
+ <p class="dtext">完成门窗、地板、石材安装及收口；定制柜不计入本节点。</p>
+ <div class="dflowhint dmerge"><span>包含子环节</span><b>安装工程（门窗／地板／石材，不含定制柜）</b></div>
  <div class="dfields">
-  <div><span>计划日期</span><b>12-22</b></div>
+  <div><span>计划日期</span><b>01-06 ~ 01-09</b></div>
   <div><span>实际日期</span><b>—</b></div>
-  <div><span>负责班组</span><b>硬装项目组</b></div>
+  <div><span>负责班组</span><b>安装班组</b></div>
+  <div><span>验收责任人</span><b>质检员</b></div>
+ </div>
+ <div class="dflowhint"><span>所属业务线</span><b>硬装施工</b><span>从开工准备到竣工验收的全工序</span></div>
+ <div class="dnote">示例说明：日期为演示排期；施工顺序与工期以确认的施工方案、现场条件及合同约定为准。硬装按标准工序归并为 8 个节点，不含定制柜安装（定制产品线单独跟踪）。</div>
+ </div></template>
+<template id="tpl-hard-8"><div class="dbody">
+ <div class="dtop"><span class="badge wait">○ 待开始</span><span class="dtop-date">从开工准备到竣工验收的全工序</span></div>
+ <h4 class="dsec">这一环节做什么</h4>
+ <p class="dtext">组织中期验收与竣工验收，汇总问题清单并复验确认，随后进入开荒保洁与交付。</p>
+ <div class="dflowhint dmerge"><span>包含子环节</span><b>中期验收 · 竣工验收</b></div>
+ <div class="dfields">
+  <div><span>计划日期</span><b>01-10 ~ 01-12</b></div>
+  <div><span>实际日期</span><b>—</b></div>
+  <div><span>负责班组</span><b>项目组</b></div>
   <div><span>验收责任人</span><b>项目负责人 / 客户</b></div>
  </div>
- <div class="dflowhint"><span>所属业务线</span><b>硬装施工</b><span>封窗 · 地面通铺 · 美缝</span></div>
- <div class="dnote">示例说明：日期为演示排期；施工顺序与工期以确认的施工方案、现场条件及合同约定为准。</div>
+ <div class="dflowhint"><span>所属业务线</span><b>硬装施工</b><span>从开工准备到竣工验收的全工序</span></div>
+ <div class="dnote">示例说明：日期为演示排期；施工顺序与工期以确认的施工方案、现场条件及合同约定为准。硬装按标准工序归并为 8 个节点，不含定制柜安装（定制产品线单独跟踪）。</div>
  </div></template>
 <template id="tpl-custom"><div class="dbody">
  <div class="dfields dfields-3">
- <div><span>计划周期</span><b>2026-11-29 → 2026-12-30</b></div>
+ <div><span>计划周期</span><b>2026-11-29 → 2027-01-09</b></div>
  <div><span>已完成</span><b>5 / 7</b></div>
  <div><span>当前状态</span><b>定制产品待安装</b></div>
 </div>
@@ -511,11 +539,11 @@ footer p{font-size:11.5px;line-height:1.75;max-width:700px;color:#b7ac97;margin-
  <span class="badge done">已完成</span><span class="drow-chev">›</span>
  </button><button type="button" class="drow" data-open="custom-6">
  <span class="drow-no wait">6</span>
- <span class="drow-main"><b>柜体安装</b><small>计划 12-28 ~ 12-29 · 实际 —</small></span>
+ <span class="drow-main"><b>柜体安装</b><small>计划 01-06 ~ 01-08 · 实际 —</small></span>
  <span class="badge wait">待开始</span><span class="drow-chev">›</span>
  </button><button type="button" class="drow" data-open="custom-7">
  <span class="drow-no wait">7</span>
- <span class="drow-main"><b>柜体交付验收</b><small>计划 12-30 · 实际 —</small></span>
+ <span class="drow-main"><b>柜体交付验收</b><small>计划 01-09 · 实际 —</small></span>
  <span class="badge wait">待开始</span><span class="drow-chev">›</span>
  </button></div>
  <div class="dnote">示例排期，具体节点以合同、定版清单及实际排期为准。</div>
@@ -524,6 +552,7 @@ footer p{font-size:11.5px;line-height:1.75;max-width:700px;color:#b7ac97;margin-
  <div class="dtop"><span class="badge done">✓ 已完成</span><span class="dtop-date">柜体（款式／板材／五金／尺寸）</span></div>
  <h4 class="dsec">这一环节做什么</h4>
  <p class="dtext">确认柜体款式、板材、五金和尺寸，形成定版清单。</p>
+ 
  <div class="dfields">
   <div><span>计划日期</span><b>11-29</b></div>
   <div><span>实际日期</span><b>11-29</b></div>
@@ -537,6 +566,7 @@ footer p{font-size:11.5px;line-height:1.75;max-width:700px;color:#b7ac97;margin-
  <div class="dtop"><span class="badge done">✓ 已完成</span><span class="dtop-date">柜体（款式／板材／五金／尺寸）</span></div>
  <h4 class="dsec">这一环节做什么</h4>
  <p class="dtext">完成拆单并提交工厂，确认下单内容与交期。</p>
+ 
  <div class="dfields">
   <div><span>计划日期</span><b>11-30</b></div>
   <div><span>实际日期</span><b>11-30</b></div>
@@ -550,6 +580,7 @@ footer p{font-size:11.5px;line-height:1.75;max-width:700px;color:#b7ac97;margin-
  <div class="dtop"><span class="badge done">✓ 已完成</span><span class="dtop-date">柜体（款式／板材／五金／尺寸）</span></div>
  <h4 class="dsec">这一环节做什么</h4>
  <p class="dtext">工厂按订单排产，生产完成后安排发货。</p>
+ 
  <div class="dfields">
   <div><span>计划日期</span><b>12-01 ~ 12-10</b></div>
   <div><span>实际日期</span><b>12-01 ~ 12-11</b></div>
@@ -563,6 +594,7 @@ footer p{font-size:11.5px;line-height:1.75;max-width:700px;color:#b7ac97;margin-
  <div class="dtop"><span class="badge done">✓ 已完成</span><span class="dtop-date">柜体（款式／板材／五金／尺寸）</span></div>
  <h4 class="dsec">这一环节做什么</h4>
  <p class="dtext">厂家发货，物流在途可跟踪。</p>
+ 
  <div class="dfields">
   <div><span>计划日期</span><b>12-12</b></div>
   <div><span>实际日期</span><b>12-12</b></div>
@@ -576,6 +608,7 @@ footer p{font-size:11.5px;line-height:1.75;max-width:700px;color:#b7ac97;margin-
  <div class="dtop"><span class="badge done">✓ 已完成</span><span class="dtop-date">柜体（款式／板材／五金／尺寸）</span></div>
  <h4 class="dsec">这一环节做什么</h4>
  <p class="dtext">到货后核对板材、五金、数量与外观，确认无误后进入安装排期。</p>
+ 
  <div class="dfields">
   <div><span>计划日期</span><b>12-15</b></div>
   <div><span>实际日期</span><b>12-15</b></div>
@@ -588,9 +621,10 @@ footer p{font-size:11.5px;line-height:1.75;max-width:700px;color:#b7ac97;margin-
 <template id="tpl-custom-6"><div class="dbody">
  <div class="dtop"><span class="badge wait">○ 待开始</span><span class="dtop-date">柜体（款式／板材／五金／尺寸）</span></div>
  <h4 class="dsec">这一环节做什么</h4>
- <p class="dtext">安装班组按排期完成柜体安装和收口，并同步更新进度。</p>
+ <p class="dtext">硬装涂料与硬装安装完成后，安装班组按排期完成柜体安装和收口，并同步更新进度。</p>
+ 
  <div class="dfields">
-  <div><span>计划日期</span><b>12-28 ~ 12-29</b></div>
+  <div><span>计划日期</span><b>01-06 ~ 01-08</b></div>
   <div><span>实际日期</span><b>—</b></div>
   <div><span>负责团队</span><b>安装班组</b></div>
   <div><span>验收责任人</span><b>项目负责人</b></div>
@@ -602,8 +636,9 @@ footer p{font-size:11.5px;line-height:1.75;max-width:700px;color:#b7ac97;margin-
  <div class="dtop"><span class="badge wait">○ 待开始</span><span class="dtop-date">柜体（款式／板材／五金／尺寸）</span></div>
  <h4 class="dsec">这一环节做什么</h4>
  <p class="dtext">按定版清单逐项验收柜体安装质量，确认后交付。</p>
+ 
  <div class="dfields">
-  <div><span>计划日期</span><b>12-30</b></div>
+  <div><span>计划日期</span><b>01-09</b></div>
   <div><span>实际日期</span><b>—</b></div>
   <div><span>负责团队</span><b>定制产品组</b></div>
   <div><span>验收责任人</span><b>项目负责人 / 客户</b></div>
@@ -613,7 +648,7 @@ footer p{font-size:11.5px;line-height:1.75;max-width:700px;color:#b7ac97;margin-
  </div></template>
 <template id="tpl-soft"><div class="dbody">
  <div class="dfields dfields-3">
- <div><span>计划周期</span><b>2026-11-29 → 2026-12-27</b></div>
+ <div><span>计划周期</span><b>2026-11-29 → 2027-01-11</b></div>
  <div><span>已完成</span><b>2 / 7</b></div>
  <div><span>当前状态</span><b>生产与备货中</b></div>
 </div>
@@ -629,23 +664,23 @@ footer p{font-size:11.5px;line-height:1.75;max-width:700px;color:#b7ac97;margin-
  <span class="badge done">已完成</span><span class="drow-chev">›</span>
  </button><button type="button" class="drow" data-open="soft-3">
  <span class="drow-no prog">3</span>
- <span class="drow-main"><b>生产与备货（家具排产、窗帘加工）</b><small>计划 12-02 ~ 12-22 · 实际 12-02 ~ 进行中</small></span>
+ <span class="drow-main"><b>生产与备货（家具排产、窗帘加工）</b><small>计划 12-02 ~ 12-25 · 实际 12-02 ~ 进行中</small></span>
  <span class="badge prog">进行中</span><span class="drow-chev">›</span>
  </button><button type="button" class="drow" data-open="soft-4">
  <span class="drow-no wait">4</span>
- <span class="drow-main"><b>发货与到场</b><small>计划 12-23 · 实际 —</small></span>
+ <span class="drow-main"><b>发货与到场</b><small>计划 01-07 · 实际 —</small></span>
  <span class="badge wait">待开始</span><span class="drow-chev">›</span>
  </button><button type="button" class="drow" data-open="soft-5">
  <span class="drow-no wait">5</span>
- <span class="drow-main"><b>到货验收</b><small>计划 12-24 · 实际 —</small></span>
+ <span class="drow-main"><b>到货验收</b><small>计划 01-08 · 实际 —</small></span>
  <span class="badge wait">待开始</span><span class="drow-chev">›</span>
  </button><button type="button" class="drow" data-open="soft-6">
  <span class="drow-no wait">6</span>
- <span class="drow-main"><b>安装摆场（家具、窗帘）</b><small>计划 12-26 ~ 12-27 · 实际 —</small></span>
+ <span class="drow-main"><b>安装摆场（家具、窗帘）</b><small>计划 01-10 ~ 01-11 · 实际 —</small></span>
  <span class="badge wait">待开始</span><span class="drow-chev">›</span>
  </button><button type="button" class="drow" data-open="soft-7">
  <span class="drow-no wait">7</span>
- <span class="drow-main"><b>软装验收</b><small>计划 12-27 · 实际 —</small></span>
+ <span class="drow-main"><b>软装验收</b><small>计划 01-11 · 实际 —</small></span>
  <span class="badge wait">待开始</span><span class="drow-chev">›</span>
  </button></div>
  <div class="dnote">示例排期，具体节点以合同、选品定版清单及实际排期为准。</div>
@@ -654,6 +689,7 @@ footer p{font-size:11.5px;line-height:1.75;max-width:700px;color:#b7ac97;margin-
  <div class="dtop"><span class="badge done">✓ 已完成</span><span class="dtop-date">家具 · 窗帘</span></div>
  <h4 class="dsec">这一环节做什么</h4>
  <p class="dtext">确认家具款式、面料与窗帘材质、颜色等选品内容。</p>
+ 
  <div class="dfields">
   <div><span>计划日期</span><b>11-29</b></div>
   <div><span>实际日期</span><b>11-29</b></div>
@@ -667,6 +703,7 @@ footer p{font-size:11.5px;line-height:1.75;max-width:700px;color:#b7ac97;margin-
  <div class="dtop"><span class="badge done">✓ 已完成</span><span class="dtop-date">家具 · 窗帘</span></div>
  <h4 class="dsec">这一环节做什么</h4>
  <p class="dtext">按定版清单下单家具、窗帘，确认交期。</p>
+ 
  <div class="dfields">
   <div><span>计划日期</span><b>12-01</b></div>
   <div><span>实际日期</span><b>12-01</b></div>
@@ -680,8 +717,9 @@ footer p{font-size:11.5px;line-height:1.75;max-width:700px;color:#b7ac97;margin-
  <div class="dtop"><span class="badge prog">◉ 进行中</span><span class="dtop-date">家具 · 窗帘</span></div>
  <h4 class="dsec">这一环节做什么</h4>
  <p class="dtext">家具工厂排产、窗帘加工，完成后进入发货。</p>
+ 
  <div class="dfields">
-  <div><span>计划日期</span><b>12-02 ~ 12-22</b></div>
+  <div><span>计划日期</span><b>12-02 ~ 12-25</b></div>
   <div><span>实际日期</span><b>12-02 ~ 进行中</b></div>
   <div><span>负责团队</span><b>软装供应商</b></div>
   <div><span>验收 / 确认人</span><b>软装项目组</b></div>
@@ -693,8 +731,9 @@ footer p{font-size:11.5px;line-height:1.75;max-width:700px;color:#b7ac97;margin-
  <div class="dtop"><span class="badge wait">○ 待开始</span><span class="dtop-date">家具 · 窗帘</span></div>
  <h4 class="dsec">这一环节做什么</h4>
  <p class="dtext">软装货物发货并送达现场，同步到场时间。</p>
+ 
  <div class="dfields">
-  <div><span>计划日期</span><b>12-23</b></div>
+  <div><span>计划日期</span><b>01-07</b></div>
   <div><span>实际日期</span><b>—</b></div>
   <div><span>负责团队</span><b>软装物流</b></div>
   <div><span>验收 / 确认人</span><b>软装项目组</b></div>
@@ -706,8 +745,9 @@ footer p{font-size:11.5px;line-height:1.75;max-width:700px;color:#b7ac97;margin-
  <div class="dtop"><span class="badge wait">○ 待开始</span><span class="dtop-date">家具 · 窗帘</span></div>
  <h4 class="dsec">这一环节做什么</h4>
  <p class="dtext">到货后核对品类、数量、颜色与外观。</p>
+ 
  <div class="dfields">
-  <div><span>计划日期</span><b>12-24</b></div>
+  <div><span>计划日期</span><b>01-08</b></div>
   <div><span>实际日期</span><b>—</b></div>
   <div><span>负责团队</span><b>软装项目组</b></div>
   <div><span>验收 / 确认人</span><b>质检员</b></div>
@@ -719,8 +759,9 @@ footer p{font-size:11.5px;line-height:1.75;max-width:700px;color:#b7ac97;margin-
  <div class="dtop"><span class="badge wait">○ 待开始</span><span class="dtop-date">家具 · 窗帘</span></div>
  <h4 class="dsec">这一环节做什么</h4>
  <p class="dtext">家具、窗帘进场安装与摆场，调整到位。</p>
+ 
  <div class="dfields">
-  <div><span>计划日期</span><b>12-26 ~ 12-27</b></div>
+  <div><span>计划日期</span><b>01-10 ~ 01-11</b></div>
   <div><span>实际日期</span><b>—</b></div>
   <div><span>负责团队</span><b>软装安装组</b></div>
   <div><span>验收 / 确认人</span><b>项目负责人</b></div>
@@ -732,8 +773,9 @@ footer p{font-size:11.5px;line-height:1.75;max-width:700px;color:#b7ac97;margin-
  <div class="dtop"><span class="badge wait">○ 待开始</span><span class="dtop-date">家具 · 窗帘</span></div>
  <h4 class="dsec">这一环节做什么</h4>
  <p class="dtext">按选品清单验收软装安装与摆场效果，确认后交付。</p>
+ 
  <div class="dfields">
-  <div><span>计划日期</span><b>12-27</b></div>
+  <div><span>计划日期</span><b>01-11</b></div>
   <div><span>实际日期</span><b>—</b></div>
   <div><span>负责团队</span><b>软装设计组</b></div>
   <div><span>验收 / 确认人</span><b>项目负责人 / 客户</b></div>
@@ -743,63 +785,66 @@ footer p{font-size:11.5px;line-height:1.75;max-width:700px;color:#b7ac97;margin-
  </div></template>
 <template id="tpl-delivery"><div class="dbody">
  <div class="dfields dfields-3">
- <div><span>计划周期</span><b>2026-12-31 → 2027-01-03</b></div>
+ <div><span>计划周期</span><b>2027-01-12 → 2027-01-15</b></div>
  <div><span>已完成</span><b>0 / 3</b></div>
  <div><span>当前状态</span><b>待开始</b></div>
 </div>
- <p class="dlead">三条业务线安装完成后统一收尾：精开荒、整体竣工验收、交付售后。点开任一子环节，可看计划与实际日期、负责团队和验收人。</p>
+ <p class="dlead">三条业务线安装完成后统一收尾：开荒保洁（精开荒）、业主验收签字、交付售后与保修登记。点开任一子环节，可看计划与实际日期、负责团队和验收人。</p>
  <div class="drows"><button type="button" class="drow" data-open="delivery-1">
  <span class="drow-no wait">1</span>
- <span class="drow-main"><b>精开荒（全屋精细保洁）</b><small>计划 12-31 · 实际 —</small></span>
+ <span class="drow-main"><b>开荒保洁（精开荒）</b><small>计划 01-12 ~ 01-13 · 实际 —</small></span>
  <span class="badge wait">待开始</span><span class="drow-chev">›</span>
  </button><button type="button" class="drow" data-open="delivery-2">
  <span class="drow-no wait">2</span>
- <span class="drow-main"><b>整体竣工验收（业主验收签字）</b><small>计划 01-02 · 实际 —</small></span>
+ <span class="drow-main"><b>业主验收签字（整体竣工验收）</b><small>计划 01-14 · 实际 —</small></span>
  <span class="badge wait">待开始</span><span class="drow-chev">›</span>
  </button><button type="button" class="drow" data-open="delivery-3">
  <span class="drow-no wait">3</span>
- <span class="drow-main"><b>交付售后（保修登记）</b><small>计划 01-03 · 实际 —</small></span>
+ <span class="drow-main"><b>交付售后（保修登记）</b><small>计划 01-15 · 实际 —</small></span>
  <span class="badge wait">待开始</span><span class="drow-chev">›</span>
  </button></div>
  <div class="dnote">示例说明：收尾时间以三条线实际安装完成时间及合同约定为准；本页为演示数据。</div>
  </div></template>
 <template id="tpl-delivery-1"><div class="dbody">
- <div class="dtop"><span class="badge wait">○ 待开始</span><span class="dtop-date">精开荒 · 整体竣工验收 · 交付售后</span></div>
+ <div class="dtop"><span class="badge wait">○ 待开始</span><span class="dtop-date">开荒保洁 · 业主验收签字 · 交付售后</span></div>
  <h4 class="dsec">这一环节做什么</h4>
  <p class="dtext">硬装、定制柜、软装三条线安装完成后，统一进行全屋精细保洁。</p>
+ 
  <div class="dfields">
-  <div><span>计划日期</span><b>12-31</b></div>
+  <div><span>计划日期</span><b>01-12 ~ 01-13</b></div>
   <div><span>实际日期</span><b>—</b></div>
   <div><span>负责团队</span><b>保洁班组</b></div>
   <div><span>验收责任人</span><b>项目负责人</b></div>
  </div>
- <div class="dflowhint"><span>所属业务线</span><b>收尾交付</b><span>精开荒 · 整体竣工验收 · 交付售后</span></div>
+ <div class="dflowhint"><span>所属业务线</span><b>收尾交付</b><span>开荒保洁 · 业主验收签字 · 交付售后</span></div>
  <div class="dnote">示例说明：收尾时间以三条线实际安装完成时间及合同约定为准；本页为演示数据。</div>
  </div></template>
 <template id="tpl-delivery-2"><div class="dbody">
- <div class="dtop"><span class="badge wait">○ 待开始</span><span class="dtop-date">精开荒 · 整体竣工验收 · 交付售后</span></div>
+ <div class="dtop"><span class="badge wait">○ 待开始</span><span class="dtop-date">开荒保洁 · 业主验收签字 · 交付售后</span></div>
  <h4 class="dsec">这一环节做什么</h4>
  <p class="dtext">汇总三条线的专项验收结果，由业主逐项验收并签字确认。</p>
+ 
  <div class="dfields">
-  <div><span>计划日期</span><b>01-02</b></div>
+  <div><span>计划日期</span><b>01-14</b></div>
   <div><span>实际日期</span><b>—</b></div>
   <div><span>负责团队</span><b>项目组</b></div>
   <div><span>验收责任人</span><b>项目负责人 / 客户</b></div>
  </div>
- <div class="dflowhint"><span>所属业务线</span><b>收尾交付</b><span>精开荒 · 整体竣工验收 · 交付售后</span></div>
+ <div class="dflowhint"><span>所属业务线</span><b>收尾交付</b><span>开荒保洁 · 业主验收签字 · 交付售后</span></div>
  <div class="dnote">示例说明：收尾时间以三条线实际安装完成时间及合同约定为准；本页为演示数据。</div>
  </div></template>
 <template id="tpl-delivery-3"><div class="dbody">
- <div class="dtop"><span class="badge wait">○ 待开始</span><span class="dtop-date">精开荒 · 整体竣工验收 · 交付售后</span></div>
+ <div class="dtop"><span class="badge wait">○ 待开始</span><span class="dtop-date">开荒保洁 · 业主验收签字 · 交付售后</span></div>
  <h4 class="dsec">这一环节做什么</h4>
  <p class="dtext">整体竣工验收通过后办理交付并登记保修，后续售后记录可查。</p>
+ 
  <div class="dfields">
-  <div><span>计划日期</span><b>01-03</b></div>
+  <div><span>计划日期</span><b>01-15</b></div>
   <div><span>实际日期</span><b>—</b></div>
   <div><span>负责团队</span><b>售后组</b></div>
   <div><span>验收责任人</span><b>项目负责人</b></div>
  </div>
- <div class="dflowhint"><span>所属业务线</span><b>收尾交付</b><span>精开荒 · 整体竣工验收 · 交付售后</span></div>
+ <div class="dflowhint"><span>所属业务线</span><b>收尾交付</b><span>开荒保洁 · 业主验收签字 · 交付售后</span></div>
  <div class="dnote">示例说明：收尾时间以三条线实际安装完成时间及合同约定为准；本页为演示数据。</div>
  </div></template>
 
@@ -819,7 +864,7 @@ footer p{font-size:11.5px;line-height:1.75;max-width:700px;color:#b7ac97;margin-
 
 <script>
 (function(){
- const META = {"pre-1": {"title": "需求确认", "kicker": "签约前 · 第 01 步", "group": "pre", "idx": 0}, "pre-2": {"title": "方案报价确认", "kicker": "签约前 · 第 02 步", "group": "pre", "idx": 1}, "sign": {"title": "正式签约", "kicker": "里程碑 · MILESTONE"}, "hard": {"title": "硬装施工", "kicker": "线 01 · 封窗 · 地面通铺 · 美缝"}, "hard-1": {"title": "开工保护与交底", "kicker": "硬装施工 · 子环节 01 / 07", "group": "hard", "idx": 0}, "hard-2": {"title": "封窗复尺与下单", "kicker": "硬装施工 · 子环节 02 / 07", "group": "hard", "idx": 1}, "hard-3": {"title": "封窗生产与到货", "kicker": "硬装施工 · 子环节 03 / 07", "group": "hard", "idx": 2}, "hard-4": {"title": "封窗安装", "kicker": "硬装施工 · 子环节 04 / 07", "group": "hard", "idx": 3}, "hard-5": {"title": "地面通铺", "kicker": "硬装施工 · 子环节 05 / 07", "group": "hard", "idx": 4}, "hard-6": {"title": "美缝施工", "kicker": "硬装施工 · 子环节 06 / 07", "group": "hard", "idx": 5}, "hard-7": {"title": "硬装验收", "kicker": "硬装施工 · 子环节 07 / 07", "group": "hard", "idx": 6}, "custom": {"title": "定制产品", "kicker": "线 02 · 柜体（款式／板材／五金／尺寸）"}, "custom-1": {"title": "选型定版（款式／板材／五金／尺寸）", "kicker": "定制产品 · 子环节 01 / 07", "group": "custom", "idx": 0}, "custom-2": {"title": "下单（拆单发厂）", "kicker": "定制产品 · 子环节 02 / 07", "group": "custom", "idx": 1}, "custom-3": {"title": "排产（工厂生产）", "kicker": "定制产品 · 子环节 03 / 07", "group": "custom", "idx": 2}, "custom-4": {"title": "发货（厂家发货）", "kicker": "定制产品 · 子环节 04 / 07", "group": "custom", "idx": 3}, "custom-5": {"title": "到货验收", "kicker": "定制产品 · 子环节 05 / 07", "group": "custom", "idx": 4}, "custom-6": {"title": "柜体安装", "kicker": "定制产品 · 子环节 06 / 07", "group": "custom", "idx": 5}, "custom-7": {"title": "柜体交付验收", "kicker": "定制产品 · 子环节 07 / 07", "group": "custom", "idx": 6}, "soft": {"title": "软装", "kicker": "线 03 · 家具 · 窗帘"}, "soft-1": {"title": "软装选品定版（家具／窗帘）", "kicker": "软装 · 子环节 01 / 07", "group": "soft", "idx": 0}, "soft-2": {"title": "软装下单（家具、窗帘）", "kicker": "软装 · 子环节 02 / 07", "group": "soft", "idx": 1}, "soft-3": {"title": "生产与备货（家具排产、窗帘加工）", "kicker": "软装 · 子环节 03 / 07", "group": "soft", "idx": 2}, "soft-4": {"title": "发货与到场", "kicker": "软装 · 子环节 04 / 07", "group": "soft", "idx": 3}, "soft-5": {"title": "到货验收", "kicker": "软装 · 子环节 05 / 07", "group": "soft", "idx": 4}, "soft-6": {"title": "安装摆场（家具、窗帘）", "kicker": "软装 · 子环节 06 / 07", "group": "soft", "idx": 5}, "soft-7": {"title": "软装验收", "kicker": "软装 · 子环节 07 / 07", "group": "soft", "idx": 6}, "delivery": {"title": "收尾交付", "kicker": "线 04 · 精开荒 · 整体竣工验收 · 交付售后"}, "delivery-1": {"title": "精开荒（全屋精细保洁）", "kicker": "收尾交付 · 子环节 01 / 03", "group": "delivery", "idx": 0}, "delivery-2": {"title": "整体竣工验收（业主验收签字）", "kicker": "收尾交付 · 子环节 02 / 03", "group": "delivery", "idx": 1}, "delivery-3": {"title": "交付售后（保修登记）", "kicker": "收尾交付 · 子环节 03 / 03", "group": "delivery", "idx": 2}};
+ const META = {"pre-1": {"title": "需求确认", "kicker": "签约前 · 第 01 步", "group": "pre", "idx": 0}, "pre-2": {"title": "方案报价确认", "kicker": "签约前 · 第 02 步", "group": "pre", "idx": 1}, "sign": {"title": "正式签约", "kicker": "里程碑 · MILESTONE"}, "hard": {"title": "硬装施工", "kicker": "线 01 · 从开工准备到竣工验收的全工序"}, "hard-1": {"title": "开工准备（材料下单·到货验收·进场交底）", "kicker": "硬装施工 · 子环节 01 / 08", "group": "hard", "idx": 0}, "hard-2": {"title": "拆除工程", "kicker": "硬装施工 · 子环节 02 / 08", "group": "hard", "idx": 1}, "hard-3": {"title": "水电工程", "kicker": "硬装施工 · 子环节 03 / 08", "group": "hard", "idx": 2}, "hard-4": {"title": "防水工程（含闭水试验、隐蔽验收）", "kicker": "硬装施工 · 子环节 04 / 08", "group": "hard", "idx": 3}, "hard-5": {"title": "泥木工程（泥瓦工程、木作吊顶）", "kicker": "硬装施工 · 子环节 05 / 08", "group": "hard", "idx": 4}, "hard-6": {"title": "涂料工程", "kicker": "硬装施工 · 子环节 06 / 08", "group": "hard", "idx": 5}, "hard-7": {"title": "安装工程（门窗、地板、石材，不含定制柜）", "kicker": "硬装施工 · 子环节 07 / 08", "group": "hard", "idx": 6}, "hard-8": {"title": "竣工验收（中期验收、竣工验收）", "kicker": "硬装施工 · 子环节 08 / 08", "group": "hard", "idx": 7}, "custom": {"title": "定制产品", "kicker": "线 02 · 柜体（款式／板材／五金／尺寸）"}, "custom-1": {"title": "选型定版（款式／板材／五金／尺寸）", "kicker": "定制产品 · 子环节 01 / 07", "group": "custom", "idx": 0}, "custom-2": {"title": "下单（拆单发厂）", "kicker": "定制产品 · 子环节 02 / 07", "group": "custom", "idx": 1}, "custom-3": {"title": "排产（工厂生产）", "kicker": "定制产品 · 子环节 03 / 07", "group": "custom", "idx": 2}, "custom-4": {"title": "发货（厂家发货）", "kicker": "定制产品 · 子环节 04 / 07", "group": "custom", "idx": 3}, "custom-5": {"title": "到货验收", "kicker": "定制产品 · 子环节 05 / 07", "group": "custom", "idx": 4}, "custom-6": {"title": "柜体安装", "kicker": "定制产品 · 子环节 06 / 07", "group": "custom", "idx": 5}, "custom-7": {"title": "柜体交付验收", "kicker": "定制产品 · 子环节 07 / 07", "group": "custom", "idx": 6}, "soft": {"title": "软装", "kicker": "线 03 · 家具 · 窗帘"}, "soft-1": {"title": "软装选品定版（家具／窗帘）", "kicker": "软装 · 子环节 01 / 07", "group": "soft", "idx": 0}, "soft-2": {"title": "软装下单（家具、窗帘）", "kicker": "软装 · 子环节 02 / 07", "group": "soft", "idx": 1}, "soft-3": {"title": "生产与备货（家具排产、窗帘加工）", "kicker": "软装 · 子环节 03 / 07", "group": "soft", "idx": 2}, "soft-4": {"title": "发货与到场", "kicker": "软装 · 子环节 04 / 07", "group": "soft", "idx": 3}, "soft-5": {"title": "到货验收", "kicker": "软装 · 子环节 05 / 07", "group": "soft", "idx": 4}, "soft-6": {"title": "安装摆场（家具、窗帘）", "kicker": "软装 · 子环节 06 / 07", "group": "soft", "idx": 5}, "soft-7": {"title": "软装验收", "kicker": "软装 · 子环节 07 / 07", "group": "soft", "idx": 6}, "delivery": {"title": "收尾交付", "kicker": "线 04 · 开荒保洁 · 业主验收签字 · 交付售后"}, "delivery-1": {"title": "开荒保洁（精开荒）", "kicker": "收尾交付 · 子环节 01 / 03", "group": "delivery", "idx": 0}, "delivery-2": {"title": "业主验收签字（整体竣工验收）", "kicker": "收尾交付 · 子环节 02 / 03", "group": "delivery", "idx": 1}, "delivery-3": {"title": "交付售后（保修登记）", "kicker": "收尾交付 · 子环节 03 / 03", "group": "delivery", "idx": 2}};
  const overlay=document.getElementById('overlay');
  const sheet=document.getElementById('sheet');
  const sheetBody=document.getElementById('sheetBody');
